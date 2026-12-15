@@ -1,0 +1,68 @@
+InitCode:
+  Title: "初始化使用者"
+  PreHeader: "初始化使用者"
+  Subject: "初始化使用者"
+  Greeting: "您好，{{.DisplayName}}："
+  Text: "已建立此使用者。請使用使用者名稱 {{.PreferredLoginName}} 登入，並點選下方按鈕完成初始化。（驗證碼：{{.Code}}）如果您未要求此郵件，請忽略。"
+  ButtonText: "完成初始化"
+PasswordReset:
+  Title: "重設密碼"
+  PreHeader: "重設密碼"
+  Subject: "重設密碼"
+  Greeting: "您好，{{.DisplayName}}："
+  Text: "我們收到了密碼重設要求。請點選下方按鈕重設密碼。（驗證碼：{{.Code}}）如果您未要求此郵件，請忽略。"
+  ButtonText: "重設密碼"
+VerifyEmail:
+  Title: "驗證電子郵件地址"
+  PreHeader: "驗證電子郵件地址"
+  Subject: "驗證電子郵件地址"
+  Greeting: "您好，{{.DisplayName}}："
+  Text: "已新增電子郵件地址。請點選下方按鈕完成驗證。（驗證碼：{{.Code}}）如果您未新增電子郵件地址，請忽略此郵件。"
+  ButtonText: "驗證電子郵件地址"
+VerifyPhone:
+  Title: "驗證手機號碼"
+  PreHeader: "驗證手機號碼"
+  Subject: "驗證手機號碼"
+  Greeting: "您好，{{.DisplayName}}："
+  Text: "已新增手機號碼。請使用以下驗證碼完成驗證：{{.Code}}"
+  ButtonText: "驗證手機號碼"
+VerifyEmailOTP:
+  Title: "驗證 OTP"
+  PreHeader: "驗證 OTP"
+  Subject: "驗證 OTP"
+  Greeting: "您好，{{.DisplayName}}："
+  Text: "請在五分鐘內使用 OTP {{.OTP}} 完成驗證，或點選「驗證」按鈕。"
+  ButtonText: "驗證"
+VerifySMSOTP:
+  Text: |-
+    {{.OTP}} 是您在 {{ .Domain }} 的 OTP，請於 {{.Expiry}} 內使用。
+
+    @{{.Domain}} #{{.OTP}}
+DomainClaimed:
+  Title: "網域已由組織認領"
+  PreHeader: "變更電子郵件地址或使用者名稱"
+  Subject: "網域已由組織認領"
+  Greeting: "您好，{{.DisplayName}}："
+  Text: "網域 {{.Domain}} 已由某個組織認領。您目前的使用者 {{.Username}} 不屬於該組織，因此必須在登入時變更電子郵件地址。我們已為此次登入建立臨時使用者名稱（{{.TempUsername}}）。"
+  ButtonText: "登入"
+PasswordlessRegistration:
+  Title: "新增 Passkey 登入"
+  PreHeader: "新增 Passkey 登入"
+  Subject: "新增 Passkey 登入"
+  Greeting: "您好，{{.DisplayName}}："
+  Text: "我們收到了新增 Passkey 登入權杖的要求。請點選下方按鈕，新增用於 Passkey 登入的權杖或裝置。"
+  ButtonText: "新增 Passkey 登入"
+PasswordChange:
+  Title: "使用者密碼已變更"
+  PreHeader: "變更密碼"
+  Subject: "使用者密碼已變更"
+  Greeting: "您好，{{.DisplayName}}："
+  Text: "您的使用者密碼已變更。如果這項變更並非由您操作，請立即重設密碼。"
+  ButtonText: "登入"
+InviteUser:
+  Title: "{{.ApplicationName}} 邀請"
+  PreHeader: "{{.ApplicationName}} 邀請"
+  Subject: "{{.ApplicationName}} 邀請"
+  Greeting: "您好，{{.DisplayName}}："
+  Text: "您的帳戶已獲邀加入 {{.ApplicationName}}。請點選下方按鈕完成邀請程序。如果您未要求此郵件，請忽略。"
+  ButtonText: "接受邀請"

@@ -1,0 +1,507 @@
+{
+  "common": {
+    "back": "返回",
+    "title": "使用 Zitadel 登入"
+  },
+  "accounts": {
+    "title": "帳戶",
+    "description": "選擇您要使用的帳戶。",
+    "addAnother": "新增另一個帳戶",
+    "noResults": "未找到帳戶",
+    "verified": "已驗證",
+    "expired": "已過期"
+  },
+  "logout": {
+    "title": "登出",
+    "description": "選擇您想登出的帳戶",
+    "noResults": "未找到帳戶",
+    "clear": "結束工作階段",
+    "verifiedAt": "最後活動時間：{time}",
+    "success": {
+      "title": "登出成功",
+      "description": "您已成功登出。"
+    }
+  },
+  "loginname": {
+    "title": "歡迎回來！",
+    "description": "請輸入您的登入資訊。",
+    "register": "註冊新使用者",
+    "submit": "繼續",
+    "labels": {
+      "loginname": "登入名稱",
+      "username": "使用者名稱",
+      "usernameOrPhoneNumber": "使用者名稱或電話號碼",
+      "usernameOrEmail": "使用者名稱或電子郵件地址"
+    },
+    "required": {
+      "loginName": "此欄位為必填"
+    },
+    "errors": {
+      "internalError": "發生內部錯誤",
+      "couldNotGetLoginSettings": "無法取得登入設定",
+      "couldNotSearchUsers": "無法搜尋使用者",
+      "couldNotGetDomain": "無法取得網域名稱",
+      "couldNotGetHost": "無法取得主機",
+      "couldNotStartIDPFlow": "無法啟動身分識別服務提供者流程",
+      "moreThanOneUserFound": "找到多個使用者。請提供唯一識別碼。",
+      "userNotFound": "系統中未找到使用者",
+      "couldNotCreateSession": "無法為使用者建立工作階段",
+      "initialUserNotSupported": "不支援初始使用者",
+      "localAuthenticationNotAllowed": "不允許本機身分驗證！請聯絡您的管理員以取得更多資訊。",
+      "passkeysNotAllowed": "不允許使用 Passkey！請聯絡管理員了解更多資訊。",
+      "couldNotFindIdentityProvider": "找不到身分識別服務提供者。",
+      "userNotActive": "使用者未啟用。請聯絡管理員了解更多資訊。"
+    }
+  },
+  "zitadel": {
+    "errors": {
+      "errorOccured": "發生錯誤",
+      "multipleUsersFound": "找到多個使用者",
+      "userNotFound": "系統中未找到使用者"
+    }
+  },
+  "password": {
+    "verify": {
+      "title": "密碼",
+      "description": "請輸入您的密碼。",
+      "resetPassword": "重設密碼",
+      "submit": "繼續",
+      "labels": {
+        "password": "密碼"
+      },
+      "required": {
+        "password": "此欄位為必填"
+      },
+      "errors": {
+        "couldNotVerifyPassword": "無法驗證密碼",
+        "couldNotResetPassword": "無法重設密碼"
+      },
+      "info": {
+        "passwordResetSent": "密碼已重設。請檢查您的電子郵件"
+      }
+    },
+    "set": {
+      "title": "設定密碼",
+      "description": "為您的帳戶設定密碼",
+      "codeSent": "新的驗證碼已傳送至您的電子郵件地址。",
+      "noCodeReceived": "沒有收到驗證碼？",
+      "resend": "重新傳送驗證碼",
+      "submit": "繼續",
+      "labels": {
+        "code": "驗證碼",
+        "newPassword": "新密碼",
+        "confirmPassword": "確認密碼"
+      },
+      "required": {
+        "code": "此欄位為必填",
+        "newPassword": "必須提供密碼！",
+        "confirmPassword": "此欄位為必填"
+      },
+      "errors": {
+        "couldNotSetPassword": "無法設定密碼",
+        "couldNotResetPassword": "無法重設密碼",
+        "couldNotVerifyPassword": "無法驗證密碼"
+      }
+    },
+    "change": {
+      "title": "更改密碼",
+      "description": "為您的帳戶設定密碼",
+      "submit": "繼續",
+      "labels": {
+        "currentPassword": "目前的密碼",
+        "newPassword": "新密碼",
+        "confirmPassword": "確認密碼"
+      },
+      "required": {
+        "currentPassword": "必須提供目前的密碼！",
+        "newPassword": "必須提供新密碼！",
+        "confirmPassword": "此欄位為必填"
+      },
+      "errors": {
+        "currentPasswordInvalid": "目前的密碼不正確。",
+        "couldNotChangePassword": "無法更改密碼",
+        "couldNotVerifyPassword": "無法驗證密碼",
+        "unknownError": "未知錯誤"
+      }
+    },
+    "complexity": {
+      "length": "必須至少有 {minLength} 個字元。",
+      "hasSymbol": "必須包含一個符號。",
+      "hasNumber": "必須包含一個數字。",
+      "hasUppercase": "必須包含一個大寫字母。",
+      "hasLowercase": "必須包含一個小寫字母。",
+      "equals": "密碼確認相符。",
+      "matches": "相符",
+      "doesNotMatch": "不相符"
+    },
+    "errors": {
+      "noHostFound": "未找到主機",
+      "couldNotSendResetLink": "無法傳送密碼重設連結",
+      "couldNotCreateSessionForUser": "無法為使用者建立工作階段",
+      "couldNotVerifyPassword": "無法驗證密碼",
+      "failedToAuthenticate": "身分驗證失敗。您已嘗試輸入密碼 {failedAttempts} 次，共允許 {maxPasswordAttempts} 次。{lockoutMessage}",
+      "failedToAuthenticateNoLimit": "身分驗證失敗。",
+      "accountLockedContactAdmin": " 請聯絡管理員以解鎖您的帳戶",
+      "userNotFound": "系統中未找到使用者",
+      "initialUserNotSupported": "不支援初始使用者",
+      "userInitialStateNotSupported": "不支援使用者初始狀態",
+      "codeOrVerificationRequired": "您必須提供驗證碼或透過有效的使用者驗證",
+      "verificationRequired": "必須完成使用者驗證",
+      "couldNotLoadSession": "無法載入工作階段",
+      "couldNotLoadAuthMethods": "無法載入驗證方式",
+      "failedPrecondition": "前置條件失敗",
+      "sessionNotValid": "工作階段無效",
+      "passwordVerificationMissing": "缺少密碼驗證。",
+      "passwordVerificationTooOld": "密碼驗證已過期。請重新驗證您的密碼。",
+      "passwordResetNotAllowed": "不允許重設密碼。請聯絡您的管理員以取得更多資訊。",
+      "localAuthenticationNotAllowed": "不允許本機身分驗證！請聯絡您的管理員以取得更多資訊。"
+    }
+  },
+  "idp": {
+    "title": "使用 SSO 登入",
+    "description": "選擇以下服務提供者中的一個進行登入",
+    "orSignInWith": "或使用以下方式登入",
+    "signInWithApple": "使用 Apple 登入",
+    "signInWithGoogle": "使用 Google 登入",
+    "signInWithAzureAD": "使用 AzureAD 登入",
+    "signInWithGithub": "使用 GitHub 登入",
+    "signInWithGitlab": "使用 GitLab 登入",
+    "signInWithZitadel": "使用 Zitadel 登入",
+    "loginError": {
+      "title": "登入失敗",
+      "description": "登入時發生錯誤。"
+    },
+    "linkingError": {
+      "title": "帳戶連結失敗",
+      "description": "連結帳戶時發生錯誤。"
+    },
+    "completeRegister": {
+      "title": "完成註冊",
+      "description": "請提供您的電子郵件地址與姓名，以完成註冊。"
+    },
+    "accountNotFound": {
+      "title": "未找到帳戶",
+      "description": "我們無法找到與您的身分識別服務提供者憑證關聯的帳戶。",
+      "info": "未找到現有帳戶。請使用現有帳戶登入或聯絡您的管理員尋求協助。",
+      "backToLogin": "返回登入"
+    },
+    "registrationFailed": {
+      "title": "註冊不可用",
+      "description": "我們無法完成註冊過程。",
+      "info": "無法確定註冊的組織。請聯絡您的管理員尋求協助。",
+      "backToLogin": "返回登入"
+    },
+    "processing": {
+      "message": "正在處理身分驗證...",
+      "noRedirect": "未從伺服器收到重新導向或錯誤",
+      "unexpectedError": "發生意外錯誤"
+    },
+    "errors": {
+      "missingParameters": "缺少必要參數",
+      "missingIdpInfo": "缺少身分識別服務提供者資訊",
+      "idpNotFound": "未找到身分識別服務提供者",
+      "linkingNotAllowed": "此身分識別服務提供者不允許關聯",
+      "linkingFailed": "無法將身分識別服務提供者關聯到帳戶",
+      "autoLinkingFailed": "無法自動關聯帳戶",
+      "userCreationFailed": "無法建立使用者帳戶",
+      "orgResolutionFailed": "無法確定註冊的組織",
+      "sessionCreationFailed": "無法建立工作階段或確定重新導向",
+      "unknownError": "發生未知錯誤"
+    }
+  },
+  "ldap": {
+    "title": "使用 LDAP 登入",
+    "description": "請輸入您的 LDAP 憑證。",
+    "submit": "繼續",
+    "labels": {
+      "username": "使用者名稱",
+      "password": "密碼"
+    },
+    "required": {
+      "username": "此欄位為必填",
+      "password": "此欄位為必填"
+    }
+  },
+  "mfa": {
+    "verify": {
+      "title": "驗證您的身分",
+      "description": "選擇以下其中一種驗證方式。",
+      "noResults": "沒有可設定的第二驗證方式。"
+    },
+    "set": {
+      "title": "設定雙因素驗證",
+      "description": "選擇以下的一個第二驗證方式。",
+      "skip": "略過"
+    }
+  },
+  "otp": {
+    "verify": {
+      "title": "雙因素驗證",
+      "totpDescription": "請輸入驗證器應用程式中的驗證碼。",
+      "smsDescription": "輸入透過簡訊收到的驗證碼。",
+      "emailDescription": "輸入透過電子郵件收到的驗證碼。",
+      "noCodeReceived": "沒有收到驗證碼？",
+      "resendCode": "重新傳送驗證碼",
+      "resendCodeIn": "重新傳送驗證碼 ({seconds}秒)",
+      "submit": "繼續",
+      "labels": {
+        "code": "驗證碼"
+      },
+      "required": {
+        "code": "此欄位為必填"
+      }
+    },
+    "set": {
+      "title": "設定雙因素驗證",
+      "totpDescription": "使用驗證器應用程式掃描 QR Code。",
+      "smsDescription": "輸入您的電話號碼以接收簡訊驗證碼。",
+      "emailDescription": "輸入您的電子郵件地址以接收電子郵件驗證碼。",
+      "totpRegisterDescription": "掃描 QR Code 或手動前往該網址。",
+      "emailAddDescription": "使用傳送到您已驗證電子郵件地址的一次性驗證碼作為第二驗證方式。",
+      "smsAddDescription": "使用傳送到您已驗證手機號碼的一次性驗證碼作為第二驗證方式。",
+      "add": "新增",
+      "emailAdded": "已新增電子郵件驗證碼。",
+      "smsAdded": "已新增簡訊驗證碼。",
+      "submit": "繼續",
+      "labels": {
+        "code": "驗證碼"
+      },
+      "required": {
+        "code": "此欄位為必填"
+      }
+    },
+    "errors": {
+      "couldNotRequestChallenge": "無法要求 OTP 驗證。",
+      "couldNotVerifyCode": "無法驗證 OTP 驗證碼",
+      "couldNotGetSession": "無法載入您的工作階段。請重新登入。",
+      "invalidMethod": "不支援此第二驗證方式。",
+      "couldNotAddEmail": "無法新增電子郵件驗證碼。",
+      "couldNotAddSms": "無法新增簡訊驗證碼。",
+      "emailNotVerified": "新增電子郵件驗證碼前，請先驗證您的電子郵件地址。",
+      "phoneNotVerified": "新增簡訊驗證碼前，請先驗證您的手機號碼。"
+    }
+  },
+  "passkey": {
+    "verify": {
+      "title": "使用 Passkey 驗證身分",
+      "description": "您的裝置將要求使用指紋、臉部辨識或裝置解鎖密碼",
+      "usePassword": "使用密碼",
+      "submit": "繼續",
+      "errors": {
+        "couldNotRequestChallenge": "無法傳送 Passkey 驗證要求",
+        "couldNotVerifyPasskey": "無法驗證 Passkey",
+        "noResponseReceived": "Passkey 驗證失敗 - 未收到回應",
+        "noRedirectProvided": "Passkey 驗證完成但未提供重新導向",
+        "couldNotRetrievePasskey": "取得 Passkey 時發生錯誤",
+        "verificationCancelled": "Passkey 驗證已取消",
+        "verificationFailed": "Passkey 驗證期間發生錯誤",
+        "couldNotFindSession": "找不到工作階段",
+        "couldNotUpdateSession": "無法更新工作階段",
+        "userNotFound": "系統中未找到使用者",
+        "couldNotDetermineRedirect": "Passkey 驗證後無法確定重新導向 URL"
+      }
+    },
+    "set": {
+      "title": "設定 Passkey",
+      "description": "您的裝置將要求使用指紋、臉部辨識或裝置解鎖密碼",
+      "info": {
+        "description": "Passkey 可讓您使用裝置上的指紋、Apple Face ID 或類似方式進行驗證。",
+        "link": "Passkey 驗證"
+      },
+      "skip": "略過",
+      "submit": "繼續",
+      "errors": {
+        "couldNotRegister": "無法開始註冊 Passkey",
+        "linkInvalid": "此連結已使用或已過期。請重新取得連結。",
+        "registrationCancelled": "Passkey 註冊已取消或未獲允許。請按「繼續」再試一次。",
+        "alreadyRegistered": "此裝置已有此帳戶的 Passkey。",
+        "registrationFailed": "註冊 Passkey 時發生錯誤",
+        "couldNotVerify": "無法驗證 Passkey"
+      }
+    }
+  },
+  "u2f": {
+    "verify": {
+      "title": "雙因素驗證",
+      "description": "使用您的裝置驗證帳戶。"
+    },
+    "set": {
+      "title": "設定雙因素驗證",
+      "description": "設定裝置為第二驗證方式。",
+      "submit": "繼續"
+    }
+  },
+  "register": {
+    "methods": {
+      "passkey": "Passkey",
+      "password": "密碼"
+    },
+    "disabled": {
+      "title": "註冊已停用",
+      "description": "註冊功能已停用。請聯絡管理員。"
+    },
+    "missingdata": {
+      "title": "缺少資料",
+      "description": "請提供電子郵件地址、名字和姓氏以完成註冊。"
+    },
+    "title": "註冊",
+    "description": "建立您的 Zitadel 帳戶。",
+    "noMethodAvailableWarning": "沒有可用的驗證方式。請聯絡您的系統管理員。",
+    "selectMethod": "選擇您想使用的驗證方式",
+    "agreeTo": "您必須同意條款與條件才能註冊",
+    "termsOfService": "服務條款",
+    "privacyPolicy": "隱私權政策",
+    "submit": "繼續",
+    "password": {
+      "title": "設定密碼",
+      "description": "為您的帳戶設定密碼",
+      "submit": "繼續",
+      "labels": {
+        "password": "密碼",
+        "confirmPassword": "確認密碼"
+      },
+      "required": {
+        "password": "必須提供密碼！",
+        "confirmPassword": "此欄位為必填"
+      }
+    },
+    "labels": {
+      "firstname": "名字",
+      "lastname": "姓氏",
+      "email": "電子郵件地址"
+    },
+    "required": {
+      "firstname": "此欄位為必填",
+      "lastname": "此欄位為必填",
+      "email": "此欄位為必填"
+    },
+    "errors": {
+      "couldNotCreateUser": "無法建立使用者",
+      "couldNotCreateSession": "無法建立工作階段",
+      "userNotFound": "系統中未找到使用者",
+      "couldNotLinkIDP": "無法將 IDP 關聯到使用者",
+      "couldNotRegisterUser": "無法註冊使用者",
+      "sessionMismatch": "註冊是在另一個瀏覽器中開始的。請使用您的身分識別服務提供者重新登入。"
+    }
+  },
+  "invite": {
+    "title": "邀請使用者",
+    "description": "提供您想邀請的使用者的電子郵件地址和姓名。",
+    "info": "使用者將收到一封包含進一步說明的電子郵件。",
+    "notAllowed": "您的設定不允許邀請使用者。",
+    "submit": "繼續",
+    "success": {
+      "title": "使用者已邀請",
+      "description": "郵件已成功傳送。",
+      "verified": "使用者已被邀請並已驗證其電子郵件。",
+      "notVerifiedYet": "使用者已被邀請。他們將收到一封包含進一步說明的電子郵件。",
+      "submit": "邀請另一位使用者"
+    }
+  },
+  "signedin": {
+    "title": "歡迎 {user}！",
+    "description": "您已登入。",
+    "continue": "繼續",
+    "error": {
+      "title": "錯誤",
+      "description": "登入時發生錯誤。"
+    }
+  },
+  "verify": {
+    "userIdMissing": "未提供使用者 ID！",
+    "successTitle": "使用者已驗證",
+    "successDescription": "使用者已成功驗證。",
+    "successContinue": "繼續",
+    "setupAuthenticator": "設定驗證器",
+    "verify": {
+      "title": "驗證使用者",
+      "description": "輸入驗證郵件中的驗證碼。",
+      "noCodeReceived": "沒有收到驗證碼？",
+      "resendCode": "重新傳送驗證碼",
+      "codeSent": "新的驗證碼已傳送至您的電子郵件地址。",
+      "submit": "繼續",
+      "labels": {
+        "code": "驗證碼"
+      },
+      "required": {
+        "code": "此欄位為必填"
+      }
+    },
+    "errors": {
+      "couldNotResendEmail": "無法重新傳送郵件",
+      "couldNotVerifyUser": "無法驗證使用者",
+      "couldNotVerifyInvite": "無法驗證邀請",
+      "couldNotVerifyEmail": "無法驗證電子郵件地址",
+      "couldNotVerify": "無法驗證",
+      "couldNotLoadUser": "無法載入使用者",
+      "couldNotLoadAuthenticators": "無法載入可用的身分驗證器",
+      "couldNotCreateSession": "無法建立工作階段",
+      "noHostFound": "未找到主機",
+      "inviteSendFailed": "傳送邀請郵件失敗",
+      "emailSendFailed": "傳送驗證郵件失敗",
+      "contextMissing": "發生錯誤。請重試。"
+    }
+  },
+  "authenticator": {
+    "title": "選擇驗證方式",
+    "description": "選擇您想使用的驗證方式",
+    "noMethodsAvailable": "沒有可用的驗證方式",
+    "allSetup": "您已經設定好了一個驗證器！",
+    "linkWithIDP": "或將其與身分識別服務提供者關聯",
+    "methods": {
+      "totp": "驗證器應用程式",
+      "u2f": "通用第二驗證方式",
+      "otpEmail": "透過電子郵件接收驗證碼",
+      "otpSms": "透過簡訊接收驗證碼",
+      "passkey": "Passkey",
+      "password": "密碼"
+    }
+  },
+  "device": {
+    "usercode": {
+      "title": "裝置代碼",
+      "description": "請輸入應用程式或裝置上顯示的代碼。",
+      "submit": "繼續",
+      "labels": {
+        "code": "代碼"
+      },
+      "required": {
+        "code": "此欄位為必填"
+      }
+    },
+    "request": {
+      "title": "{appName} 想要連線",
+      "description": "{appName} 將存取：",
+      "usercode": "裝置上顯示的代碼：",
+      "disclaimer": "點選「允許」即表示您允許 {appName} 與 Zitadel 依照各自的服務條款及隱私權政策使用您的資訊。您可以隨時撤銷此存取權限。",
+      "submit": "允許",
+      "deny": "拒絕"
+    },
+    "scope": {
+      "openid": "驗證您的身分。",
+      "email": "檢視您的電子郵件地址。",
+      "profile": "檢視您的完整個人資料。",
+      "offline_access": "允許離線存取您的帳戶。"
+    }
+  },
+  "error": {
+    "noUserCode": "未提供使用者代碼！",
+    "noDeviceRequest": "沒有找到裝置要求。",
+    "unknownContext": "無法取得使用者相關資訊。請先輸入使用者名稱，或提供 loginName 作為搜尋參數。",
+    "sessionExpired": "工作階段已過期或需要重新驗證身分，請重新登入。",
+    "failedLoading": "載入資料失敗，請再試一次。",
+    "tryagain": "重試",
+    "couldNotContinueSession": "無法繼續工作階段 - 缺少使用者資訊",
+    "couldNotClearSession": "無法結束工作階段。請重試。",
+    "secondFactorRequired": "請先驗證您的第二驗證方式，然後再設定新的身分驗證方式。",
+    "authenticatorNotAllowed": "您的組織不允許使用此身分驗證方式。",
+    "sessionResolution": {
+      "cookieMissing": "找不到繼續操作所需的瀏覽器工作階段。請重新開始登入。",
+      "cookieInvalid": "您的瀏覽器工作階段已失效。請重新開始登入。",
+      "entryNotFound": "此帳戶的登入工作階段已不存在。請重新登入。",
+      "sessionNotFound": "此登入工作階段已結束或過期。請重新登入。",
+      "lookupFailed": "無法驗證您的登入工作階段。請再試一次。",
+      "restart": "重新開始登入"
+    }
+  }
+}

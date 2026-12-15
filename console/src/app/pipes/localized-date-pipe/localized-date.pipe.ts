@@ -13,7 +13,7 @@ export class LocalizedDatePipe implements PipeTransform {
 
   public transform(value: any, pattern?: string): any {
     if (pattern && pattern === 'fromNow') {
-      moment.locale(this.translateService.currentLang ?? 'en');
+      moment.locale(this.translateService.currentLang === 'zh-Hant' ? 'zh-tw' : (this.translateService.currentLang ?? 'en'));
 
       let date = moment(value);
       if (moment().diff(date, 'days') <= 2) {
@@ -23,7 +23,7 @@ export class LocalizedDatePipe implements PipeTransform {
       }
     }
     if (pattern && pattern === 'regular') {
-      moment.locale(this.translateService.currentLang ?? 'en');
+      moment.locale(this.translateService.currentLang === 'zh-Hant' ? 'zh-tw' : (this.translateService.currentLang ?? 'en'));
       return this.getDateInRegularFormat(value);
     } else {
       const lang = supportedLanguages.includes(this.translateService.currentLang) ? this.translateService.currentLang : 'en';

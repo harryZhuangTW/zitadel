@@ -29,9 +29,15 @@
         "{projectRoot}/buf.gen.yaml",
         "{projectRoot}/package.json",
         "{workspaceRoot}/pnpm-lock.yaml",
-        { "dependentTasksOutputFiles": ".artifacts/bin/*/*/protoc-gen-js" },
-        { "dependentTasksOutputFiles": ".artifacts/bin/*/*/protoc-gen-grpc-web" },
-        { "dependentTasksOutputFiles": ".artifacts/bin/*/*/protoc-gen-openapiv2" }
+        {
+          "dependentTasksOutputFiles": ".artifacts/bin/*/*/protoc-gen-js"
+        },
+        {
+          "dependentTasksOutputFiles": ".artifacts/bin/*/*/protoc-gen-grpc-web"
+        },
+        {
+          "dependentTasksOutputFiles": ".artifacts/bin/*/*/protoc-gen-openapiv2"
+        }
       ],
       "outputs": ["{projectRoot}/src/app/proto/generated"]
     },
@@ -42,8 +48,12 @@
       },
       "cache": true,
       "inputs": [
-        { "runtime": "uname -s" },
-        { "runtime": "uname -m" },
+        {
+          "runtime": "uname -s"
+        },
+        {
+          "runtime": "uname -m"
+        },
         "{projectRoot}/scripts/install-proto-plugins.sh"
       ],
       "outputs": [
@@ -67,6 +77,28 @@
       "description": "Runs the Management Console in development mode with hot-reloading",
       "continuous": true,
       "dependsOn": ["generate", "^build"]
+    },
+    "lint-check-language": {
+      "description": "Checks browser language resolution",
+      "executor": "nx:run-commands",
+      "cache": true,
+      "options": {
+        "command": "node --test console/scripts/language.test.mjs"
+      },
+      "inputs": ["{projectRoot}/scripts/language.test.mjs", "{projectRoot}/src/app/utils/language.ts"]
+    },
+    "lint-check-i18n": {
+      "description": "Checks Traditional Chinese translation completeness and interpolation variables",
+      "executor": "nx:run-commands",
+      "cache": true,
+      "options": {
+        "command": "node console/scripts/check-traditional-chinese.mjs"
+      },
+      "inputs": [
+        "{projectRoot}/scripts/check-traditional-chinese.mjs",
+        "{projectRoot}/src/assets/i18n/en.json",
+        "{projectRoot}/src/assets/i18n/zh-Hant.json"
+      ]
     }
   }
 }

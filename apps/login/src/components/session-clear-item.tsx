@@ -15,7 +15,7 @@ import { Translated } from "./translated";
 
 export function SessionClearItem({ session, reload }: { session: Session; reload: () => void }) {
   const currentLocale = useLocale();
-  moment.locale(currentLocale === "zh" ? "zh-cn" : currentLocale);
+  moment.locale(currentLocale === "zh" ? "zh-cn" : currentLocale === "zh-Hant" ? "zh-tw" : currentLocale);
   const t = useTranslations("error");
 
   const [_loading, setLoading] = useState<boolean>(false);

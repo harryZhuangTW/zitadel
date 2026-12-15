@@ -63,6 +63,9 @@ describe("auth-utils", () => {
       expect(getValidLocaleFromUILocales(["de-CH"])).toBe("de");
       expect(getValidLocaleFromUILocales(["en-US"])).toBe("en");
       expect(getValidLocaleFromUILocales(["zh-CN"])).toBe("zh");
+      expect(getValidLocaleFromUILocales(["zh-TW"])).toBe("zh-Hant");
+      expect(getValidLocaleFromUILocales(["zh-Hant-TW"])).toBe("zh-Hant");
+      expect(getValidLocaleFromUILocales(["zh-Hans-TW"])).toBe("zh");
     });
 
     it("should return first valid language when multiple provided", () => {

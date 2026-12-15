@@ -15,12 +15,15 @@ export class CountryCallingCodesService {
 
   public getCountryCallingCodes(): CountryPhoneCode[] {
     const currentLang = this.translateService.currentLang ?? 'en';
+    const traditionalNames = currentLang === 'zh-Hant' ? new Intl.DisplayNames(['zh-Hant'], { type: 'region' }) : undefined;
+    const countryName = (code: CountryCode): string | undefined =>
+      traditionalNames?.of(code.toString()) ?? i18nIsoCountries.getName(code.toString(), currentLang);
     const countryPhoneCodes = getCountries()
-      .filter((code: CountryCode) => i18nIsoCountries.getName(code.toString(), currentLang))
+      .filter((code: CountryCode) => countryName(code))
       .map((code: CountryCode) => {
         return <CountryPhoneCode>{
           countryCode: code,
-          countryName: i18nIsoCountries.getName(code.toString(), currentLang),
+          countryName: countryName(code)!,
           countryCallingCode: getCountryCallingCode(code),
         };
       })

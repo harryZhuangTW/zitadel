@@ -1,0 +1,1430 @@
+Errors:
+  Internal: "發生了內部錯誤"
+  NoChangesFound: "沒有變化"
+  OriginNotAllowed: "這個\"來源\"是不被允許的"
+  IDMissing: "缺少 ID"
+  ResourceOwnerMissing: "缺少資源擁有者組織"
+  RemoveFailed: "無法移除"
+  PermissionDenied: "權限不足"
+  ProjectionName:
+    Invalid: "錯誤的對映名稱"
+  Assets:
+    EmptyKey: "資產的 Key 為空"
+    Store:
+      NotInitialized: "資產儲存未初始化"
+      NotConfigured: "未設定資產儲存"
+    Bucket:
+      Internal: "建立儲存桶時發生內部錯誤"
+      AlreadyExists: "儲存桶已存在"
+      CreateFailed: "未建立儲存桶"
+      ListFailed: "無法讀取儲存桶"
+      RemoveFailed: "未刪除儲存桶"
+      SetPublicFailed: "無法將儲存桶設定為公開"
+    Object:
+      PutFailed: "未建立物件"
+      GetFailed: "無法讀取物件"
+      NotFound: "找不到物件"
+      PresignedTokenFailed: "無法建立簽名權杖"
+      ListFailed: "無法讀取物件列表"
+      RemoveFailed: "無法移除物件"
+  Limit:
+    ExceedsDefault: "超出預設限制"
+  Limits:
+    NotFound: "未找到限制"
+    NoneSpecified: "未指定限制"
+    Instance:
+      Blocked: "實例被阻止"
+  Restrictions:
+    NoneSpecified: "未指定限制"
+    DefaultLanguageMustBeAllowed: "預設語言必須被允許"
+  Language:
+    NotParsed: "無法解析語言"
+    NotSupported: "語言不支援"
+    NotAllowed: "語言不被允許"
+    Undefined: "語言未定義"
+    Duplicate: "語言有重複"
+  OIDCSettings:
+    NotFound: "OIDC 設定未找到"
+    AlreadyExists: "OIDC 設定已存在"
+  SecretGenerator:
+    AlreadyExists: "密鑰產生器已存在"
+    TypeMissing: "缺少密鑰產生器類型"
+    NotFound: "找不到密鑰產生器"
+  SMSConfig:
+    NotFound: "未找到 SMS 設定"
+    AlreadyActive: "SMS 設定已啟用"
+    AlreadyDeactivated: "SMS 設定已停用"
+    NotExternalVerification: "SMS 設定不支援驗證碼"
+  SMTP:
+    NotEmailMessage: "訊息不是電子郵件訊息"
+    RequiredAttributes: "必須設定主題、收件人和內容，但部分或全部為空"
+    CouldNotSplit: "無法拆分主機和埠以連線到 smtp"
+    CouldNotDial: "無法與 SMTP 伺服器聯絡，請檢查埠、防火牆問題..."
+    CouldNotDialTLS: "無法使用 TLS 與 SMTP 伺服器聯絡，請檢查埠、防火牆問題..."
+    CouldNotCreateClient: "無法建立 smtp 用戶端"
+    CouldNotStartTLS: "無法啟動 tls"
+    CouldNotAuth: "無法新增 smtp 身分驗證，請檢查您的使用者名稱和密碼是否正確，如果正確，可能您的服務提供者需要 Zitadel 不支援的身分驗證方法"
+    CouldNotSetSender: "無法設定寄件者"
+    CouldNotSetRecipient: "無法設定收件人"
+  SMTPConfig:
+    TestPassword: "未找到測試密碼"
+    NotFound: "未找到 SMTP 設定"
+    AlreadyExists: "SMTP 設定已存在"
+    AlreadyDeactivated: "SMTP 設定已停用"
+    SenderAdressNotCustomDomain: "寄件者地址必須設定為實例的自訂網域。"
+    TestEmailNotFound: "找不到用於測試的電子郵件地址"
+  Notification:
+    NoDomain: "未找到對應的網域名稱"
+  User:
+    NotFound: "找不到使用者"
+    AlreadyExists: "使用者已存在"
+    NotFoundOnOrg: "在所選組織中找不到使用者"
+    IDAmbiguous: "使用者 ID 已被重複建立。解決此問題前無法簽發新的憑證"
+    NotAllowedOrg: "使用者不是所需組織的成員"
+    UserIDMissing: "缺少使用者 ID"
+    UserIDWrong: "要求中的使用者與已通過身分驗證的使用者不相符"
+    DomainPolicyNil: "組織政策為空"
+    EmailAsUsernameNotAllowed: "電子郵件不允許作為使用者名稱"
+    Invalid: "使用者資料無效"
+    DomainNotAllowedAsUsername: "網域已被保留，無法使用"
+    AlreadyInactive: "使用者已處於停用狀態"
+    NotInactive: "使用者未處於停用狀態"
+    CantDeactivateInitial: "處於初始狀態的使用者只能刪除不能停用"
+    ShouldBeActiveOrInitial: "使用者未處於啟用或初始狀態"
+    AlreadyInitialised: "使用者已經初始化"
+    NotInitialised: "使用者尚未初始化"
+    NotLocked: "使用者未鎖定"
+    NoChanges: "未發現任何更改"
+    InitCodeNotFound: "未找到初始化驗證碼"
+    UsernameNotChanged: "使用者名稱未更改"
+    InvalidURLTemplate: "URL 範本無效"
+    Locked: "使用者已被鎖定"
+    Profile:
+      NotFound: "未找到個人資料"
+      NotChanged: "個人資料未更改"
+      Empty: "個人資料為空"
+      FirstNameEmpty: "個人資料中的名字為空"
+      LastNameEmpty: "個人資料中的姓氏為空"
+      IDMissing: "缺少個人資料 ID"
+    Email:
+      NotFound: "電子郵件沒有找到"
+      Invalid: "電子郵件無效"
+      AlreadyVerified: "電子郵件已經過驗證"
+      NotChanged: "電子郵件未更改"
+      Empty: "電子郵件是空的"
+      IDMissing: "缺少電子郵件 ID"
+    Phone:
+      NotFound: "手機號碼未找到"
+      Invalid: "手機號碼無效"
+      AlreadyVerified: "手機號碼已經驗證"
+      Empty: "電話號碼是空的"
+      NotChanged: "電話號碼沒有改變"
+      VerifyingRemovalIsNotSupported: "驗證手機號碼刪除不受支援"
+    Address:
+      NotFound: "找不到地址"
+      NotChanged: "地址沒有改變"
+    Machine:
+      Key:
+        NotFound: "找不到服務帳戶金鑰"
+        AlreadyExisting: "服務帳戶金鑰已存在"
+        Invalid: "公鑰不是採用 PEM 編碼的 PKIX 格式的有效 RSA 公鑰"
+      Secret:
+        NotExisting: "密鑰不存在"
+        Invalid: "密鑰無效"
+        CouldNotGenerate: "無法產生密鑰"
+    PAT:
+      NotFound: "未找到個人存取權杖"
+    Metadata:
+      Conflicting: "後設資料不得同時在 [user] 和 [human] 欄位中設定"
+    NotHuman: "使用者必須是個人"
+    NotMachine: "使用者必須是服務帳戶"
+    WrongType: "不允許此使用者類型"
+    NotAllowedToLink: "不允許使用者連結外部登入服務提供者"
+    Username:
+      AlreadyExists: "使用者名稱已被使用"
+      Reserved: "使用者名稱已被使用"
+      Empty: "使用者名稱是空的"
+    Code:
+      Empty: "驗證碼為空"
+      NotFound: "驗證碼不存在"
+      Expired: "驗證碼已過期"
+      GeneratorAlgNotSupported: "不支援的生成器演算法"
+      Invalid: "驗證碼無效"
+    Password:
+      NotFound: "未找到密碼"
+      Empty: "密碼為空"
+      Invalid: "密碼無效"
+      NotSet: "使用者未設定密碼"
+      NotChanged: "新密碼不能與目前的密碼相同"
+      NotSupported: "不支援密碼雜湊編碼。檢視 https://zitadel.com/docs/concepts/architecture/secrets#hashed-secrets"
+    PasswordComplexityPolicy:
+      NotFound: "未找到密碼政策"
+      MinLength: "密碼太短"
+      MinLengthNotAllowed: "給定的最小長度不被允許"
+      HasLower: "密碼必須包含小寫"
+      HasUpper: "密碼必須包含大寫"
+      HasNumber: "密碼必須包含數字"
+      HasSymbol: "密碼必須包含符號"
+    ExternalIDP:
+      Invalid: "外部 IDP 無效"
+      IDPConfigNotExisting: "IDP 提供者對此組織無效"
+      NotAllowed: "外部 IDP 不允許"
+      MinimumExternalIDPNeeded: "必須新增至少一個 IDP"
+      AlreadyExists: "外部 IDP 已存在"
+      NotFound: "未找到外部 IDP"
+      LoginFailed: "外部 IDP 登入失敗"
+    MFA:
+      OTP:
+        AlreadyReady: "OTP (一次性密碼) 已經設定好了"
+        NotExisting: "OTP (一次性密碼) 不存在"
+        NotReady: "OTP (一次性密碼) 還沒準備好"
+        InvalidCode: "無效的驗證碼"
+        Reused: "此驗證碼已被使用。請等待新的驗證碼"
+      U2F:
+        NotExisting: "U2F 不存在"
+      Passwordless:
+        NotExisting: "未設定 Passkey 登入"
+      RecoveryCodes:
+        Empty: "未提供復原碼"
+        InvalidCode: "提供的復原碼無效"
+        MaxCountExceeded: "復原碼數量已超過最大限制"
+        NotReady: "復原碼尚未準備好使用"
+        ConfigInvalid: "復原碼設定無效"
+    WebAuthN:
+      NotFound: "找不到 WebAuthN 權杖"
+      BeginRegisterFailed: "WebAuthN 註冊失敗"
+      MarshalError: "編組資料錯誤"
+      ErrorOnParseCredential: "解析憑證資料時出錯"
+      CreateCredentialFailed: "建立憑證時發生錯誤"
+      BeginLoginFailed: "WebAuthN 登入失敗"
+      ValidateLoginFailed: "驗證登入憑證時發生錯誤"
+      CloneWarning: "憑證可能已被複製"
+    RefreshToken:
+      Invalid: "Refresh Token 無效"
+      NotFound: "未找到 Refresh Token"
+  Org:
+    AlreadyExists: "該組織名稱或 ID 已被佔用"
+    Invalid: "組織無效"
+    AlreadyDeactivated: "組織已停用"
+    AlreadyActive: "組織已處於啟用狀態"
+    Empty: "組織為空"
+    NotFound: "未找到組織"
+    NotActive: "組織未啟用"
+    NotChanged: "組織資訊未改變"
+    DefaultOrgNotDeletable: "預設組織不應刪除"
+    ZitadelOrgNotDeletable: "不得刪除與Zitadel專案有關的組織"
+    InvalidDomain: "無效的網域名稱"
+    DomainMissing: "網域名稱缺失"
+    DomainNotOnOrg: "組織中不存在此網域"
+    DomainNotVerified: "網域名稱未驗證"
+    DomainAlreadyVerified: "網域已驗證"
+    DomainVerificationTypeInvalid: "網域名稱驗證類型無效"
+    DomainVerificationMissing: "網域名稱驗證尚未開始"
+    DomainVerificationFailed: "網域名稱驗證失敗"
+    DomainVerificationTXTNotFound: "找不到您網域的 _zitadel-challenge TXT 記錄。請確認已將記錄新增至 DNS 伺服器，或等待新記錄傳播。"
+    DomainVerificationTXTNoMatch: "已找到您網域的 _zitadel-challenge TXT 記錄，但其中的權杖文字不正確。請確認已將正確權杖新增至 DNS 伺服器，或等待新記錄傳播。"
+    DomainVerificationHTTPNotFound: "在預期的 URL 找不到驗證檔案。請確認檔案已上傳至正確位置，且具有讀取權限。"
+    DomainVerificationHTTPNoMatch: "已在預期的 URL 找到驗證檔案，但其中的權杖文字不正確。請檢查檔案內容。"
+    DomainVerificationTimeout: "查詢 DNS 伺服器超時"
+    PrimaryDomainNotDeletable: "不得刪除組織網域名稱"
+    DomainNotFound: "未找到網域名稱"
+    MemberIDMissing: "缺少成員 ID"
+    MemberNotFound: "未找到組織成員"
+    InvalidMember: "組織成員無效"
+    UserIDMissing: "缺少使用者 ID"
+    PolicyAlreadyExists: "政策已存在"
+    PolicyNotExisting: "政策不存在"
+    IdpInvalid: "IDP 設定無效"
+    IdpNotExisting: "IDP 設定不存在"
+    OIDCConfigInvalid: "OIDC IDP 設定無效"
+    IdpIsNotOIDC: "IDP 設定不是 OIDC 類型"
+    Domain:
+      AlreadyExists: "網域名稱已存在"
+      InvalidCharacter: "網域只能包含英文字母、數字、句點（.）及連字號（-）"
+      EmptyString: "移除無效的非英數字元後，網域名稱為空"
+    LoginPolicy:
+      NotFound: "未找到登入政策"
+      Invalid: "登入政策無效"
+      RedirectURIInvalid: "預設重新導向 URL 無效"
+      NotExisting: "登入政策不存在"
+      AlreadyExists: "登入政策已存在"
+      IdpProviderAlreadyExisting: "IDP 提供者已存在"
+      IdpProviderNotExisting: "IDP 提供者不存在"
+      RegistrationNotAllowed: "不允許註冊"
+      UsernamePasswordNotAllowed: "不允許使用使用者名稱/密碼登入"
+      MFA:
+        AlreadyExists: "多因素身分驗證已經存在"
+        NotExisting: "多因素身分驗證不存在"
+        Unspecified: "多因素身分驗證無效"
+    MailTemplate:
+      NotFound: "未找到預設郵件模板"
+      NotChanged: "預設郵件模板未更改"
+      AlreadyExists: "預設郵件模板已存在"
+      Invalid: "預設郵件模板無效"
+    CustomMessageText:
+      NotFound: "未找到預設訊息文字"
+      NotChanged: "預設訊息文字未更改"
+      AlreadyExists: "預設訊息文字已存在"
+      Invalid: "預設訊息文字無效"
+    PasswordComplexityPolicy:
+      NotFound: "未找到密碼複雜度政策"
+      Empty: "密碼複雜度政策為空"
+      NotExisting: "密碼複雜度政策不存在"
+      AlreadyExists: "密碼複雜度政策已存在"
+    PasswordLockoutPolicy:
+      NotFound: "密碼鎖定政策不存在"
+      Empty: "密碼鎖定政策為空"
+      NotExisting: "密碼鎖定政策不存在"
+      AlreadyExists: "密碼鎖定政策已存在"
+    PasswordAgePolicy:
+      NotFound: "密碼有效期限政策不存在"
+      Empty: "密碼有效期限政策為空"
+      NotExisting: "密碼有效期限政策不存在"
+      AlreadyExists: "密碼有效期限政策已存在"
+    NotificationPolicy:
+      NotFound: "未找到通知政策"
+      NotChanged: "通知政策沒有改變"
+      AlreadyExists: "已經存在的通知政策"
+    LabelPolicy:
+      NotFound: "找不到品牌客製化政策"
+      NotChanged: "品牌客製化政策未變更"
+    IDPConfig:
+      NotExisting: "身分提供者設定不存在"
+  Project:
+    ProjectIDMissing: "缺少專案 ID"
+    AlreadyExists: "組織中已存在此專案"
+    OrgNotExisting: "組織不存在"
+    UserNotExisting: "使用者不存在"
+    CouldNotGenerateClientSecret: "無法產生 Client Secret"
+    Invalid: "專案無效"
+    NotActive: "專案不是啟用狀態"
+    NotInactive: "專案不是停用狀態"
+    NotFound: "專案不存在"
+    UserIDMissing: "缺少使用者 ID"
+    Member:
+      NotFound: "專案成員不存在"
+      Invalid: "專案成員無效"
+      AlreadyExists: "專案成員已存在"
+      NotExisting: "專案成員不存在"
+    MinimumOneRoleNeeded: "必須新增至少一個角色"
+    Role:
+      AlreadyExists: "角色已存在"
+      Invalid: "角色無效"
+      NotExisting: "角色不存在"
+    IDMissing: "缺少 ID"
+    App:
+      AlreadyExists: "應用已存在"
+      NotFound: "應用不存在"
+      Invalid: "無效的應用"
+      NotExisting: "應用不存在"
+      NotActive: "應用不是啟用狀態"
+      NotInactive: "應用不是停用狀態"
+      OIDCConfigInvalid: "OIDC 設定無效"
+      APIConfigInvalid: "API 設定無效"
+      SAMLConfigInvalid: "SAML 設定無效"
+      IsNotOIDC: "應用不是 OIDC 類型"
+      IsNotAPI: "應用不是 API 類型"
+      IsNotSAML: "應用不是 SAML 類型"
+      SAMLMetadataMissing: "缺少 SAML 後設資料"
+      SAMLMetadataFormat: "SAML 後設資料格式化錯誤"
+      SAMLEntityIDAlreadyExisting: "SAML EntityID 已經存在"
+      OIDCAuthMethodNoSecret: "選擇的 OIDC 身分驗證方法不需要密鑰"
+      APIAuthMethodNoSecret: "選擇的 API 身分驗證方法不需要密鑰"
+      AuthMethodNoPrivateKeyJWT: "選擇的身分驗證方法不需要 Key"
+      ClientSecretInvalid: "Client Secret 無效"
+      Key:
+        AlreadyExisting: "應用程式金鑰已存在"
+        NotFound: "找不到應用程式金鑰"
+    RequiredFieldsMissing: "缺少一些必填欄位"
+    Grant:
+      AlreadyExists: "專案授權已存在"
+      NotFound: "未找到專案授權"
+      Invalid: "專案授權無效"
+      NotExisting: "專案授權不存在"
+      HasNotExistingRole: "專案中有角色不存在"
+      NotActive: "專案授權不是啟用狀態"
+      NotInactive: "專案授權不是停用狀態"
+  Instance:
+    AlreadyExists: "實例已經存在"
+    NotChanged: "實例沒有改變"
+    NotFound: "找不到實例。請確認網域是否正確。請參閱 https://zitadel.com/docs/apis/introduction#domains"
+    Member:
+      RolesNotChanged: "角色沒有改變"
+    MemberInvalid: "成員無效"
+    MemberAlreadyExisting: "成員已存在"
+    MemberNotExisting: "成員不存在"
+    IDMissing: "缺少 ID"
+    IdpInvalid: "IDP 設定無效"
+    IdpNotExisting: "IDP 設定不存在"
+    OIDCConfigInvalid: "OIDC IDP 設定無效"
+    IdpIsNotOIDC: "IDP 設定不是 OIDC 類型"
+    LoginPolicyInvalid: "登入政策無效"
+    LoginPolicyNotExisting: "登入政策不存在"
+    IdpProviderInvalid: "IDP 提供者無效"
+    LoginPolicy:
+      NotFound: "預設登入政策不存在"
+      NotChanged: "預設登入政策沒有改變"
+      NotExisting: "預設登入政策不存在"
+      AlreadyExists: "預設登入政策已存在"
+      RedirectURIInvalid: "預設重新導向 URL 無效"
+      MFA:
+        AlreadyExists: "MFA 已存在"
+        NotExisting: "MFA 不存在"
+        Unspecified: "MFA 無效"
+      IDP:
+        AlreadyExists: "身分提供者已存在"
+        NotExisting: "身分提供者不存在"
+        Invalid: "身分提供者無效"
+      IDPConfig:
+        AlreadyExists: "身分提供者設定已存在"
+        NotInactive: "身分提供者設定不是停用狀態"
+        NotActive: "身分提供者設定不是啟動狀態"
+    LabelPolicy:
+      NotFound: "找不到預設品牌客製化政策"
+      NotChanged: "預設品牌客製化政策未變更"
+    MailTemplate:
+      NotFound: "預設郵件模板不存在"
+      NotChanged: "預設郵件模板未更改"
+      AlreadyExists: "預設郵件模板已存在"
+      Invalid: "預設郵件模板無效"
+    CustomMessageText:
+      NotFound: "預設訊息文字不存在"
+      NotChanged: "預設訊息文字未更改"
+      AlreadyExists: "預設訊息文字已存在"
+      Invalid: "預設訊息文字無效"
+    PasswordComplexityPolicy:
+      NotFound: "預設密碼複雜度政策不存在"
+      NotExisting: "預設密碼複雜度政策不存在"
+      AlreadyExists: "預設密碼複雜度政策已存在"
+      Empty: "預設密碼複雜度政策為空"
+      NotChanged: "預設密碼複雜度政策未更改"
+    PasswordAgePolicy:
+      NotFound: "預設密碼有效期限政策不存在"
+      NotExisting: "預設密碼有效期限政策不存在"
+      AlreadyExists: "預設密碼有效期限政策已存在"
+      Empty: "預設密碼有效期限政策為空"
+      NotChanged: "預設密碼有效期限政策未更改"
+    PasswordLockoutPolicy:
+      NotFound: "預設密碼鎖定政策不存在"
+      NotExisting: "預設密碼鎖定政策不存在"
+      AlreadyExists: "預設密碼鎖定政策已存在"
+      Empty: "預設密碼鎖定政策為空"
+      NotChanged: "預設密碼鎖定政策未更改"
+    DomainPolicy:
+      NotFound: "組織網域政策不存在"
+      Empty: "組織網域政策為空"
+      NotExisting: "組織網域政策不存在"
+      AlreadyExists: "組織網域政策已存在"
+      NotChanged: "組織網域政策未更改"
+    NotificationPolicy:
+      NotFound: "沒有找到預設的通知政策"
+      NotChanged: "預設的通知政策沒有改變"
+      AlreadyExists: "預設的通知政策已經存在"
+  Policy:
+    AlreadyExists: "政策已存在"
+    Label:
+      Invalid:
+        PrimaryColor: "主色調不是有效的十六進位顏色值"
+        BackgroundColor: "背景顏色不是有效的十六進位顏色值"
+        WarnColor: "警告顏色不是有效的十六進位顏色值"
+        FontColor: "字型顏色不是有效的十六進位顏色值"
+        PrimaryColorDark: "主色調 (深色模式) 不是有效的十六進位顏色值"
+        BackgroundColorDark: "背景顏色 (深色模式) 不是有效的十六進位顏色值"
+        WarnColorDark: "警告顏色 (深色模式) 不是有效的十六進位顏色值"
+        FontColorDark: "字型顏色 (深色模式) 不是有效的十六進位顏色值"
+  UserGrant:
+    AlreadyExists: "使用者授權已存在"
+    NotFound: "使用者授權不存在"
+    Invalid: "使用者授權無效"
+    NotChanged: "使用者授權未更改"
+    IDMissing: "沒有 ID"
+    NoPermissionForProject: "使用者對此專案沒有權限"
+    RoleKeyNotFound: "角色不存在"
+  Member:
+    AlreadyExists: "成員已存在"
+  IDPConfig:
+    AlreadyExists: "IDP 設定名稱已存在"
+    NotExisting: "身分提供者設定不存在"
+  Changes:
+    NotFound: "未找到任何歷史記錄"
+    AuditRetention: "歷史記錄在稽核日誌保留範圍之外"
+  Token:
+    NotFound: "權杖不存在"
+    Invalid: "權杖無效"
+  UserSession:
+    NotFound: "使用者工作階段不存在"
+  Key:
+    NotFound: "找不到金鑰"
+    ExpireBeforeNow: "過期日期是過去的無效日期"
+  Login:
+    LoginPolicy:
+      MFA:
+        ForceAndNotConfigured: "已設定必須使用多因素驗證，但尚未設定任何可用的驗證服務提供者。請聯絡系統管理員。"
+  Step:
+    Started:
+      AlreadyExists: "設定已存在"
+    Done:
+      AlreadyExists: "設定完成已存在"
+  CustomText:
+    AlreadyExists: "自訂文字已存在"
+    Invalid: "自訂文字無效"
+    NotFound: "自訂文字不存在"
+  TranslationFile:
+    ReadError: "讀取翻譯檔案時出錯"
+    MergeError: "翻譯檔案無法與自訂翻譯合併"
+    NotFound: "翻譯檔案不存在"
+  Metadata:
+    NotFound: "後設資料不存在"
+    NoData: "後設資料列表為空"
+    Invalid: "後設資料無效"
+    KeyNotExisting: "一個或多個鍵不存在"
+  Action:
+    Invalid: "動作無效"
+    NotFound: "動作不存在"
+    NotActive: "動作不是啟用狀態"
+    NotInactive: "動作不是停用狀態"
+    MaxAllowed: "不允許更多啟用中的動作"
+    NotEnabled: "未啟用「動作」功能"
+  Flow:
+    FlowTypeMissing: "缺少流程類型"
+    Empty: "流程已為空"
+    WrongTriggerType: "觸發器類型無效"
+    NoChanges: "未更改"
+    ActionIDsNotExist: "動作 ID 不存在"
+  Query:
+    CloseRows: "SQL 語句無法完成"
+    SQLStatement: "無法建立 SQL 語句"
+    InvalidRequest: "要求無效"
+    TooManyNestingLevels: "查詢巢狀級別過多（最多 20 個）"
+    LimitExceeded: "限制已超出"
+  Quota:
+    AlreadyExists: "這個單位的配額已經存在"
+    NotFound: "沒有找到該單位的配額"
+    Invalid:
+      CallURL: "配額呼叫的URL是無效的"
+      Percent: "配額百分比低於1"
+      Unimplemented: "該單位沒有實施配額"
+      Amount: "配額數量低於1"
+      ResetInterval: "配額重設時間間隔短於1分鐘"
+      Noop: "未設定通知的無上限配額不會產生作用"
+    Access:
+      Exhausted: "已驗證要求的配額已用完"
+    Execution:
+      Exhausted: "動作執行秒數的配額已用完"
+  LogStore:
+    Access:
+      StorageFailed: "儲存存取日誌到資料庫失敗"
+      ScanFailed: "查詢已驗證要求的使用情況失敗"
+    Execution:
+      StorageFailed: "將動作執行日誌儲存至資料庫失敗"
+      ScanFailed: "查詢動作執行秒數的使用情況失敗"
+  Session:
+    IDMissing: "缺少工作階段 ID"
+    NotFound: "找不到工作階段"
+    NotExisting: "工作階段不存在"
+    Terminated: "工作階段已經終止"
+    Expired: "工作階段已過期"
+    PositiveLifetime: "工作階段有效期限不得小於 0"
+    Token:
+      Invalid: "工作階段權杖是無效的"
+    WebAuthN:
+      NoChallenge: "工作階段缺少 WebAuthN 驗證挑戰"
+  Intent:
+    IDPMissing: "要求中缺少 IdP ID"
+    IDPInvalid: "要求的 IDP 無效"
+    ResponseInvalid: "IDP 回應無效"
+    MissingSingleMappingAttribute: "不包含對映屬性或具有多個值"
+    SuccessURLMissing: "要求中缺少成功時導向的 URL"
+    FailureURLMissing: "要求中缺少失敗時導向的 URL"
+    StateMissing: "要求中缺少狀態參數"
+    NotStarted: "意圖沒有開始或已經結束"
+    NotSucceeded: "意圖不成功"
+    Expired: "意圖已過期"
+    TokenCreationFailed: "權杖建立失敗"
+    InvalidToken: "意圖權杖是無效的"
+    OtherUser: "意圖是為另一個使用者準備的"
+  AuthRequest:
+    AlreadyExists: "AuthRequest已經存在"
+    NotExisting: "AuthRequest不存在"
+    WrongLoginClient: "其他登入用戶端建立的AuthRequest"
+    AlreadyHandled: "身分驗證要求已被處理"
+    NotAuthenticated: "使用者尚未通過身分驗證"
+  OIDCSession:
+    RefreshTokenInvalid: "Refresh Token 無效"
+    Token:
+      Invalid: "權杖無效"
+      Expired: "權杖已過期"
+    InvalidClient: "沒有為該客戶發放權杖"
+  SAMLRequest:
+    AlreadyExists: "SAMLRequest 已存在"
+    NotExisting: "SAMLRequest不存在"
+    WrongLoginClient: "其他登入用戶端建立的 SAMLRequest"
+    AlreadyHandled: "SAML要求已被處理"
+  SAMLSession:
+    InvalidClient: "未向該用戶端發出 SAMLResponse"
+  DeviceAuth:
+    NotFound: "裝置授權要求不存在"
+    AlreadyHandled: "裝置授權要求已被處理"
+  Feature:
+    NotExisting: "功能不存在"
+    TypeNotSupported: "不支援此功能類型"
+    InvalidValue: "此功能的值無效"
+  Target:
+    Invalid: "目標無效"
+    NoTimeout: "目標未設定逾時時間"
+    InvalidURL: "目標的 URL 無效"
+    NotFound: "未找到目標"
+    InvalidExpirationDate: "金鑰的到期日期必須是將來的時間"
+    PublicKeyExpired: "目標公鑰已過期"
+    PublicKeyActive: "無法刪除使用中的目標公鑰"
+    InvalidPublicKey: "公鑰無效。必須是 PEM 編碼的 RSA 或 ECDSA 公鑰，格式為 PKCS#8"
+  Execution:
+    ConditionInvalid: "執行條件無效"
+    Invalid: "執行無效"
+    NotFound: "未找到執行"
+    IncludeNotFound: "找不到包含項目"
+    NoTargets: "尚未設定目標"
+    Failed: "執行失敗"
+    ResponseIsNotValidJSON: "回應不是有效的 JSON"
+    MissingEncryptionKey: "缺少加密金鑰"
+  UserSchema:
+    NotEnabled: "未啟用「使用者架構」功能"
+    Type:
+      Missing: "缺少使用者架構類型"
+      AlreadyExists: "使用者架構類型已存在"
+    Authenticator:
+      Invalid: "驗證器類型無效"
+    NotActive: "使用者架構未啟用"
+    NotInactive: "使用者架構尚未停用"
+    NotExists: "使用者架構不存在"
+    ID:
+      Missing: "缺少使用者架構 ID"
+    Invalid: "使用者架構無效"
+    Data:
+      Invalid: "使用者架構的資料無效"
+  TokenExchange:
+    Token:
+      Missing: "缺少權杖"
+      Invalid: "權杖無效"
+      TypeMissing: "缺少權杖類型"
+      TypeNotAllowed: "不允許的權杖類型"
+      TypeNotSupported: "不支援權杖類型"
+      NotForAPI: "API 不允許使用模擬權杖"
+    Impersonation:
+      PolicyDisabled: "實例安全政策已停用身分模擬"
+  WebKey:
+    ActiveDelete: "無法刪除使用中的 Web 金鑰"
+    Config: "無效的 Web 金鑰設定"
+    Duplicate: "Web 金鑰 ID 不唯一"
+    NoActive: "找不到使用中的 Web 金鑰"
+    NotFound: "未找到 Web 金鑰"
+  IDP:
+    InvalidSearchQuery: "無效的搜尋查詢"
+    ClientIDMissing: "缺少用戶端 ID"
+    TeamIDMissing: "缺少團隊 ID"
+    KeyIDMissing: "缺少金鑰 ID"
+    PrivateKeyMissing: "缺少私鑰"
+    InvalidPrivateKey: "無效的私鑰格式"
+
+AggregateTypes:
+  action: "動作"
+  instance: "實例"
+  key_pair: "金鑰對"
+  org: "組織"
+  project: "專案"
+  user: "使用者"
+  usergrant: "使用者授權"
+  quota: "配額"
+  feature: "功能"
+  target: "目標"
+  execution: "執行"
+  user_schema: "使用者架構"
+  auth_request: "身分驗證要求"
+  device_auth: "裝置授權"
+  idpintent: "IDP 意圖"
+  limits: "限制"
+  milestone: "里程碑"
+  oidc_session: "OIDC 工作階段"
+  restrictions: "限制"
+  system: "系統"
+  session: "工作階段"
+  web_key: "Web 金鑰"
+  saml_request: "SAML 要求"
+  saml_session: "SAML 工作階段"
+EventTypes:
+  execution:
+    set: "已設定執行"
+    removed: "執行已刪除"
+  target:
+    added: "目標已建立"
+    changed: "目標改變"
+    removed: "目標已刪除"
+  user:
+    added: "已新增使用者"
+    notification:
+      rejected: "通知已拒絕"
+    selfregistered: "使用者自行註冊"
+    initialization:
+      code:
+        added: "生成初始化驗證碼"
+        sent: "傳送初始化驗證碼"
+      check:
+        succeeded: "初始化檢查成功"
+        failed: "初始化檢查失敗"
+    token:
+      added: "已建立存取權杖"
+      v2.added: "已建立存取權杖"
+      removed: "已刪除存取權杖"
+    impersonated: "已模擬使用者身分"
+    username:
+      reserved: "保留使用者名稱"
+      released: "使用者名稱已釋出"
+      changed: "使用者名稱已更改"
+    email:
+      reserved: "電子郵件地址已保留"
+      released: "電子郵件地址已釋出"
+      changed: "電子郵件地址已更改"
+      verified: "電子郵件地址已驗證"
+      verification:
+        failed: "電子郵件驗證失敗"
+      code:
+        added: "生成電子郵件驗證碼"
+        sent: "傳送電子郵件驗證碼"
+    machine:
+      added: "已新增服務帳戶"
+      changed: "服務帳戶已變更"
+      key:
+        added: "新增服務帳戶金鑰"
+        removed: "刪除服務帳戶金鑰"
+      secret:
+        set: "已設定密鑰"
+        updated: "密鑰雜湊已更新"
+        removed: "已刪除密鑰"
+        check:
+          succeeded: "密鑰驗證成功"
+          failed: "密鑰驗證失敗"
+    human:
+      added: "新增使用者"
+      selfregistered: "使用者自行註冊"
+      avatar:
+        added: "新增了頭像"
+        removed: "刪除了頭像"
+      initialization:
+        code:
+          added: "生成初始化驗證碼"
+          sent: "傳送初始化驗證碼"
+        check:
+          succeeded: "初始化檢查成功"
+          failed: "初始化檢查失敗"
+      invite:
+        code:
+          added: "生成了邀請碼"
+          sent: "傳送了邀請碼"
+        check:
+          succeeded: "邀請檢查成功"
+          failed: "邀請檢查失敗"
+      username:
+        reserved: "保留使用者名稱"
+        released: "使用者名稱已釋出"
+      email:
+        changed: "電子郵件地址已更改"
+        verified: "電子郵件地址已驗證"
+        verification:
+          failed: "電子郵件地址驗證失敗"
+        code:
+          added: "生成電子郵件地址驗證碼"
+          sent: "傳送電子郵件地址驗證碼"
+      password:
+        changed: "更改密碼"
+        code:
+          added: "生成重設密碼驗證碼"
+          sent: "傳送重設密碼驗證碼"
+        check:
+          succeeded: "密碼檢查成功"
+          failed: "密碼檢查失敗"
+        change:
+          sent: "密碼更改已傳送"
+        hash:
+          updated: "密碼雜湊已更新"
+      externallogin:
+        check:
+          succeeded: "外部登入成功"
+      externalidp:
+        added: "新增了外部 IDP"
+        removed: "移除了外部 IDP"
+        cascade:
+          removed: "移除了外部 IDP"
+        id:
+          migrated: "IDP 的外部使用者 ID 已遷移"
+      phone:
+        changed: "修改手機號碼"
+        verified: "已驗證手機號碼"
+        verification:
+          failed: "手機號碼驗證失敗"
+        code:
+          added: "生成手機號碼驗證碼"
+          sent: "傳送手機號碼驗證碼"
+        removed: "刪除手機號碼"
+      profile:
+        changed: "更改個人資料"
+      address:
+        changed: "更改使用者地址"
+      mfa:
+        otp:
+          added: "新增 MFA OTP"
+          verified: "驗證 MFA OTP"
+          removed: "刪除 MFA OTP"
+          check:
+            succeeded: "驗證 MFA OTP 成功"
+            failed: "驗證 MFA OTP 失敗"
+            reused: "重複使用 MFA OTP 驗證碼"
+          sms:
+            added: "新增了多因素 OTP 簡訊"
+            removed: "刪除了多因素 OTP 簡訊"
+            code:
+              added: "新增了多因素 OTP 簡訊驗證碼"
+              sent: "已傳送多因素 OTP 簡訊驗證碼"
+            check:
+              succeeded: "多因素 OTP 簡訊驗證成功"
+              failed: "多因素 OTP 簡訊驗證失敗"
+          email:
+            added: "新增了多因素 OTP 電子郵件"
+            removed: "刪除了多因素 OTP 電子郵件"
+            code:
+              added: "新增了多因素 OTP 電子郵件驗證碼"
+              sent: "已傳送多因素 OTP 電子郵件驗證碼"
+            check:
+              succeeded: "多因素 OTP 電子郵件驗證成功"
+              failed: "多因素 OTP 電子郵件驗證失敗"
+        u2f:
+          token:
+            added: "新增 MFA U2F 權杖"
+            verified: "驗證 MFA U2F 權杖"
+            removed: "刪除 MFA U2F 權杖"
+            begin:
+              login: "開始驗證 MFA U2F"
+            check:
+              succeeded: "驗證 MFA U2F 成功"
+              failed: "驗證 MFA U2F 失敗"
+            signcount:
+              changed: "MFA U2F 權杖的簽章計數已變更"
+        init:
+          skipped: "略過 MFA 初始化"
+      passwordless:
+        token:
+          added: "新增 Passkey 登入權杖"
+          verified: "驗證 Passkey 登入權杖"
+          removed: "刪除 Passkey 登入權杖"
+          begin:
+            login: "Passkey 登入檢查開始"
+          check:
+            succeeded: "Passkey 登入檢查成功"
+            failed: "Passkey 登入檢查失敗"
+          signcount:
+            changed: "Passkey 登入權杖的簽章計數已變更"
+        initialization:
+          code:
+            added: "新增 Passkey 初始化驗證碼"
+            sent: "傳送 Passkey 初始化驗證碼"
+            requested: "發起 Passkey 初始化驗證碼要求"
+            check:
+              succeeded: "Passkey 初始化驗證碼驗證成功"
+              failed: "Passkey 初始化驗證碼驗證失敗"
+      signed:
+        out: "使用者已登出"
+      refresh:
+        token:
+          added: "建立 Refresh Token"
+          renewed: "已更新 Refresh Token"
+          removed: "刪除 Refresh Token"
+    locked: "使用者鎖定"
+    unlocked: "解鎖使用者"
+    deactivated: "停用使用者"
+    reactivated: "啟用使用者"
+    removed: "刪除使用者"
+    password:
+      changed: "修改密碼"
+      code:
+        added: "生成重設密碼驗證碼"
+        sent: "傳送驗證碼"
+      check:
+        succeeded: "密碼檢查成功"
+        failed: "密碼檢查失敗"
+    phone:
+      changed: "更改手機號碼"
+      verified: "驗證手機號碼"
+      verification:
+        failed: "手機號碼驗證失敗"
+      code:
+        added: "生成的手機號碼驗證碼"
+        sent: "傳送手機號碼驗證碼"
+        removed: "電話號碼已刪除"
+    profile:
+      changed: "修改使用者資料"
+    address:
+      changed: "修改使用者地址"
+    mfa:
+      otp:
+        added: "新增 MFA OTP"
+        verified: "驗證 MFA OTP"
+        removed: "刪除 MFA OTP"
+        check:
+          succeeded: "MFA OTP 驗證成功"
+          failed: "MFA OTP 驗證失敗"
+        init:
+          skipped: "略過 MFA 初始化"
+      init:
+        skipped: "略過多因素初始化"
+    signed:
+      out: "使用者已登出"
+    grant:
+      added: "新增授權"
+      changed: "更改授權"
+      removed: "刪除授權"
+      deactivated: "停用授權"
+      reactivated: "啟用授權"
+      reserved: "保留授權"
+      released: "釋放授權"
+      cascade:
+        removed: "刪除授權"
+        changed: "更改授權"
+    metadata:
+      set: "已設定使用者後設資料"
+      removed: "刪除使用者後設資料"
+      removed.all: "刪除所有使用者後設資料"
+    domain:
+      claimed: "已認領網域名稱"
+      claimed.sent: "已傳送網域認領通知"
+    pat:
+      added: "新增個人存取權杖"
+      removed: "個人存取權杖已刪除"
+  org:
+    added: "新增組織"
+    changed: "更改組織"
+    deactivated: "停用組織"
+    reactivated: "啟用組織"
+    removed: "刪除組織"
+    domain:
+      added: "新增網域名稱"
+      verification:
+        added: "新增網域名稱驗證"
+        failed: "網域名稱驗證失敗"
+      verified: "驗證網域名稱"
+      removed: "刪除網域名稱"
+      primary:
+        set: "已設定組織網域"
+      reserved: "保留網域名稱"
+      released: "釋放網域名稱"
+    name:
+      reserved: "保留組織名"
+      released: "釋放組織名"
+    member:
+      added: "新增組織成員"
+      changed: "更改組織成員"
+      removed: "刪除組織成員"
+      cascade:
+        removed: "已刪除組織級聯成員"
+    iam:
+      policy:
+        added: "新增系統政策"
+        changed: "更改系統政策"
+        removed: "刪除系統政策"
+    idp:
+      config:
+        added: "新增 IDP 設定"
+        changed: "更改 IDP 設定"
+        removed: "刪除 IDP 設定"
+        deactivated: "停用 IDP 設定"
+        reactivated: "啟用 IDP 設定"
+      oidc:
+        config:
+          added: "新增 OIDC IDP 設定"
+          changed: "更改 OIDC IDP 設定"
+      saml:
+        config:
+          added: "新增 SAML IDP 設定"
+          changed: "更改 SAML IDP 設定"
+      jwt:
+        config:
+          added: "新增了 JWT IDP 設定"
+          changed: "JWT IDP 設定已更改"
+    customtext:
+      set: "設定自訂文字"
+      removed: "刪除自訂文字"
+      template:
+        removed: "刪除自訂文字模板"
+    policy:
+      login:
+        added: "新增登入政策"
+        changed: "更改登入政策"
+        removed: "刪除登入政策"
+        idpprovider:
+          added: "新增 IDP 到登入政策"
+          removed: "從登入政策刪除 IDP"
+          cascade:
+            removed: "從登入政策中刪除了身分提供者級聯"
+        secondfactor:
+          added: "新增第二驗證方式到登入政策"
+          removed: "已從登入政策移除第二驗證方式"
+        multifactor:
+          added: "新增 MFA 到登入政策"
+          removed: "從登入政策刪除 MFA"
+      password:
+        complexity:
+          added: "新增密碼複雜度政策"
+          changed: "更改密碼複雜度政策"
+          removed: "刪除密碼複雜度政策"
+        age:
+          added: "新增密碼有效期限政策"
+          changed: "更改密碼有效期限政策"
+          removed: "刪除密碼有效期限政策"
+        lockout:
+          added: "新增密碼鎖定政策"
+          changed: "更改密碼鎖定政策"
+          removed: "刪除密碼鎖定政策"
+      label:
+        added: "新增品牌客製化政策"
+        changed: "更改品牌客製化政策"
+        activated: "啟用品牌客製化政策"
+        removed: "刪除品牌客製化政策"
+        logo:
+          added: "已將 Logo 新增至品牌客製化政策"
+          removed: "從品牌客製化政策刪除 Logo"
+          dark:
+            added: "已將深色模式 Logo 新增至品牌客製化政策"
+            removed: "已從品牌客製化政策移除深色模式 Logo"
+        icon:
+          added: "新增圖示到品牌客製化政策"
+          removed: "從品牌客製化政策中刪除圖示"
+          dark:
+            added: "已將深色模式圖示新增至品牌客製化政策"
+            removed: "從品牌客製化政策中刪除圖示 (深色模式)"
+        font:
+          added: "字型新增到品牌客製化政策"
+          removed: "從品牌客製化政策中刪除字型"
+        assets:
+          removed: "從品牌客製化政策中刪除的資產"
+      privacy:
+        added: "新增隱私政策和服務條款"
+        changed: "隱私政策和服務條款已更改"
+        removed: "隱私政策和 TOS 已刪除"
+      domain:
+        added: "新增了網域政策"
+        changed: "網域政策已更改"
+        removed: "網域政策已刪除"
+      lockout:
+        added: "新增鎖定政策"
+        changed: "鎖定政策已變更"
+        removed: "鎖定政策已刪除"
+      notification:
+        added: "增加了通知政策"
+        changed: "通知政策改變"
+        removed: "刪除了通知政策"
+    flow:
+      trigger_actions:
+        set: "設定動作"
+        cascade:
+          removed: "刪除動作級聯"
+        removed: "刪除動作"
+      cleared: "流程已清除"
+    mail:
+      template:
+        added: "新增了電子郵件模板"
+        changed: "電子郵件模板已更改"
+        removed: "電子郵件模板已刪除"
+      text:
+        added: "新增了電子郵件文字"
+        changed: "電子郵件文字已更改"
+        removed: "電子郵件文字已刪除"
+    metadata:
+      removed: "後設資料已刪除"
+      removed.all: "所有後設資料已刪除"
+      set: "已設定後設資料"
+  project:
+    added: "新增專案"
+    changed: "更改專案"
+    deactivated: "停用專案"
+    reactivated: "啟用專案"
+    removed: "刪除專案"
+    member:
+      added: "新增專案成員"
+      changed: "更改專案成員"
+      removed: "刪除專案成員"
+      cascade:
+        removed: "移除專案成員級聯"
+    role:
+      added: "新增專案角色"
+      changed: "更改專案角色"
+      removed: "刪除專案角色"
+    grant:
+      added: "新增外部授權"
+      changed: "更改外部授權"
+      removed: "刪除外部授權"
+      deactivated: "停用外部授權"
+      reactivated: "啟用外部授權"
+      cascade:
+        changed: "更改外部授權"
+      member:
+        added: "新增存取成員"
+        changed: "更改存取成員"
+        removed: "刪除存取成員"
+        cascade:
+          removed: "刪除管理存取級聯"
+    application:
+      added: "新增應用"
+      changed: "更改應用"
+      removed: "刪除應用"
+      deactivated: "停用應用"
+      reactivated: "啟用應用"
+      oidc:
+        secret:
+          check:
+            succeeded: "檢查 OIDC Client Secret 成功"
+            failed: "檢查 OIDC Client Secret 失敗"
+        key:
+          added: "新增了 OIDC 應用金鑰"
+          removed: "OIDC 應用金鑰已刪除"
+      api:
+        secret:
+          check:
+            succeeded: "API 密鑰驗證成功"
+            failed: "API 密鑰驗證失敗"
+        key:
+          added: "新增應用 Key"
+          removed: "刪除應用 Key"
+      config:
+        saml:
+          added: "新增 SAML 設定"
+          changed: "更改 SAML 設定"
+        oidc:
+          added: "新增 OIDC 設定"
+          changed: "更改 OIDC 設定"
+          secret:
+            changed: "更改 OIDC Secret"
+            updated: "OIDC 密鑰雜湊已更新"
+        api:
+          added: "新增 API 設定"
+          changed: "更改 API 設定"
+          secret:
+            changed: "更改 API Secret"
+            updated: "API 密鑰雜湊已更新"
+  policy:
+    password:
+      complexity:
+        added: "新增密碼複雜度政策"
+        changed: "更改密碼複雜度政策"
+      age:
+        added: "新增密碼有效期限政策"
+        changed: "更改密碼有效期限政策"
+      lockout:
+        added: "新增密碼鎖定政策"
+        changed: "更改密碼鎖定政策"
+  iam:
+    setup:
+      started: "開始 Zitadel 設定"
+      done: "Zitadel 設定完成"
+    global:
+      org:
+        set: "設定全域組織"
+    project:
+      iam:
+        set: "設定 Zitadel 專案"
+    member:
+      added: "新增 Zitadel 成員"
+      changed: "更改 Zitadel 成員"
+      removed: "刪除 Zitadel 成員"
+      cascade:
+        removed: "刪除 Zitadel 成員級聯"
+    idp:
+      config:
+        added: "新增 IDP 設定"
+        changed: "更改 IDP 設定"
+        removed: "刪除 IDP 設定"
+        deactivated: "停用 IDP 設定"
+        reactivated: "啟用 IDP 設定"
+      oidc:
+        config:
+          added: "新增 OIDC IDP 設定"
+          changed: "更改 OIDC IDP 設定"
+      saml:
+        config:
+          added: "新增 SAML IDP 設定"
+          changed: "更改 SAML IDP 設定"
+      jwt:
+        config:
+          added: "新增了身分提供者的 JWT 設定"
+          changed: "身分識別服務提供者的 JWT 設定已變更"
+    customtext:
+      set: "設定文字"
+      removed: "刪除文字"
+    policy:
+      login:
+        added: "新增預設登入政策"
+        changed: "更改預設登入政策"
+        idpprovider:
+          added: "IDP 新增到預設登入政策"
+          removed: "從預設登入政策中刪除 IDP"
+      label:
+        added: "新增品牌客製化政策"
+        changed: "更改品牌客製化政策"
+        activated: "啟用品牌客製化政策"
+        logo:
+          added: "已將 Logo 新增至品牌客製化政策"
+          removed: "從品牌客製化政策刪除 Logo"
+          dark:
+            added: "已將深色模式 Logo 新增至品牌客製化政策"
+            removed: "已從品牌客製化政策移除深色模式 Logo"
+        icon:
+          added: "新增圖示到品牌客製化政策"
+          removed: "從品牌客製化政策中刪除圖示"
+          dark:
+            added: "已將深色模式圖示新增至品牌客製化政策"
+            removed: "從品牌客製化政策中刪除圖示 (深色模式)"
+        font:
+          added: "字型新增到品牌客製化政策"
+          removed: "從品牌客製化政策中刪除字型"
+        assets:
+          removed: "從品牌客製化政策中刪除的資產"
+    default:
+      language:
+        set: "設定預設語言"
+    oidc:
+      settings:
+        added: "新增 OIDC 設定"
+        changed: "更改 OIDC 設定"
+        removed: "刪除 OIDC 設定"
+    secret:
+      generator:
+        added: "新增密鑰產生器"
+        changed: "變更密鑰產生器"
+        removed: "刪除密鑰產生器"
+    smtp:
+      config:
+        added: "新增 SMTP 設定"
+        changed: "更改 SMTP 設定"
+        activated: "SMTP 設定已啟用"
+        deactivated: "SMTP 設定已停用"
+        removed: "SMTP 設定已刪除"
+        password:
+          changed: "SMTP 密碼已變更"
+    sms:
+      config:
+        twilio:
+          added: "新增 Twilio SMS 提供者"
+          changed: "更改 Twilio SMS 提供者"
+          token:
+            changed: "更改 Twilio SMS 提供者權杖"
+          removed: "刪除 Twilio SMS 提供者"
+          activated: "啟用 Twilio SMS 提供者"
+          deactivated: "停用 Twilio SMS 提供者"
+  key_pair:
+    added: "新增金鑰對"
+    certificate:
+      added: "已新增憑證"
+  action:
+    added: "新增動作"
+    changed: "更改動作"
+    deactivated: "停用動作"
+    reactivated: "啟用動作"
+    removed: "刪除動作"
+  instance:
+    added: "實例已新增"
+    changed: "實例已更改"
+    customtext:
+      removed: "自訂文字已刪除"
+      set: "已設定自訂文字"
+      template:
+        removed: "刪除了自訂文字模板"
+    default:
+      language:
+        set: "預設語言設定"
+      org:
+        set: "已設定預設組織"
+    domain:
+      added: "已新增網域名稱"
+      primary:
+        set: "已設定主要網域"
+      removed: "網域名稱已刪除"
+    iam:
+      console:
+        set: "Zitadel管理控制台應用程式已設定"
+      project:
+        set: "已設定 Zitadel 專案"
+    mail:
+      template:
+        added: "新增了電子郵件模板"
+        changed: "電子郵件模板已更改"
+      text:
+        added: "新增了電子郵件文字"
+        changed: "電子郵件文字已更改"
+    member:
+      added: "已新增實例成員"
+      changed: "實例成員發生變化"
+      removed: "實例成員已刪除"
+      cascade:
+        removed: "實例成員級聯已刪除"
+    notification:
+      provider:
+        debug:
+          fileadded: "新增了檔案除錯通知提供程式"
+          filechanged: "檔案除錯通知提供程式已更改"
+          fileremoved: "刪除檔案除錯通知提供程式"
+          logadded: "新增了日誌除錯通知提供程式"
+          logchanged: "日誌除錯通知提供程式已更改"
+          logremoved: "日誌除錯通知提供程式已刪除"
+    oidc:
+      settings:
+        added: "新增了 OIDC 設定"
+        changed: "OIDC 設定已更改"
+    policy:
+      domain:
+        added: "新增了網域政策"
+        changed: "網域政策已更改"
+      label:
+        activated: "品牌客製化政策已啟用"
+        added: "新增了品牌客製化政策"
+        assets:
+          removed: "已刪除品牌客製化政策中的資產"
+        changed: "品牌客製化政策已更改"
+        font:
+          added: "新增到品牌客製化政策的字型"
+          removed: "從品牌客製化政策中刪除的字型"
+        icon:
+          added: "圖示已新增到品牌客製化政策"
+          removed: "圖示已從品牌客製化政策中刪除"
+          dark:
+            added: "圖示已新增到深色模式品牌客製化政策"
+            removed: "圖示已從深色模式品牌客製化政策中刪除"
+        logo:
+          added: "徽標已新增到品牌客製化政策中"
+          removed: "徽標已從品牌客製化政策中刪除"
+          dark:
+            added: "徽標已新增到深色模式品牌客製化政策中"
+            removed: "徽標從深色模式品牌客製化政策中刪除"
+      lockout:
+        added: "新增了鎖定政策"
+        changed: "鎖定政策已更改"
+      login:
+        added: "新增了登入政策"
+        changed: "登入政策已更改"
+        idpprovider:
+          added: "身分提供者已新增到登入政策中"
+          cascade:
+            removed: "身分提供者級聯從登入政策中刪除"
+          removed: "身分提供者已從登入政策中刪除"
+        multifactor:
+          added: "登入政策中新增了多因素"
+          removed: "從登入政策中刪除了多因素"
+        secondfactor:
+          added: "已將第二驗證方式新增至登入政策"
+          removed: "已從登入政策移除第二驗證方式"
+      password:
+        age:
+          added: "新增了密碼有效期限政策"
+          changed: "密碼期限政策已更改"
+        complexity:
+          added: "新增了密碼複雜度政策"
+          changed: "密碼複雜度政策已變更"
+      privacy:
+        added: "新增了隱私政策"
+        changed: "隱私政策已更改"
+      security:
+        set: "已設定安全政策"
+    removed: "實例已刪除"
+    secret:
+      generator:
+        added: "新增密鑰產生器"
+        changed: "密鑰產生器已變更"
+        removed: "密鑰產生器已移除"
+    sms:
+      configtwilio:
+        activated: "Twilio SMS 設定已啟用"
+        added: "新增了 Twilio SMS 設定"
+        changed: "Twilio SMS 設定已更改"
+        deactivated: "Twilio SMS 設定已停用"
+        removed: "Twilio SMS 設定已刪除"
+        token:
+          changed: "Twilio SMS 設定的權杖已更改"
+    smtp:
+      config:
+        added: "新增了 SMTP 設定"
+        changed: "SMTP 設定已更改"
+        activated: "SMTP 設定已啟用"
+        deactivated: "SMTP 設定已停用"
+        password:
+          changed: "SMTP 設定密碼已更改"
+        removed: "SMTP 設定已刪除"
+  user_schema:
+    created: "已建立使用者架構"
+    updated: "使用者架構已更新"
+    deactivated: "使用者架構已停用"
+    reactivated: "使用者架構已重新啟用"
+    deleted: "使用者架構已刪除"
+    user:
+      created: "使用者已建立"
+      updated: "使用者已更新"
+      deleted: "使用者已刪除"
+      email:
+        updated: "電子郵件地址已更改"
+        verified: "電子郵件地址已驗證"
+        verification:
+          failed: "電子郵件地址驗證失敗"
+        code:
+          added: "電子郵件地址驗證碼已生成"
+          sent: "電子郵件地址驗證碼已傳送"
+      phone:
+        updated: "電話號碼已更改"
+        verified: "電話號碼已驗證"
+        verification:
+          failed: "電話號碼驗證失敗"
+        code:
+          added: "電話號碼驗證碼已生成"
+          sent: "電話號碼驗證碼已傳送"
+  web_key:
+    added: "已新增 Web Key"
+    activated: "已啟用 Web Key"
+    deactivated: "已停用 Web Key"
+    removed: "已刪除 Web Key"
+Application:
+  OIDC:
+    UnsupportedVersion: "不支援您的 OIDC 版本"
+    V1:
+      NotCompliant: "您的設定不符合要求，並且與 OIDC 1.0 標準不同。"
+      NoRedirectUris: "必須至少註冊一個重新導向 URL。"
+      NotAllCombinationsAreAllowed: "設定是合規的，但並非所有可能的組合都是允許的。"
+      Code:
+        RedirectUris:
+          HttpOnlyForWeb: "授權類型為 Code 時，僅允許 Web 應用程式使用 HTTP 重新導向 URI。"
+          CustomOnlyForNative: "授權類型為 Code 時，僅允許原生應用程式使用自訂重新導向 URI（例如 appname://）。"
+      Implicit:
+        RedirectUris:
+          CustomNotAllowed: "授權類型為隱式時不允許自訂重新導向 URL。"
+          HttpNotAllowed: "授權類型為隱式時不允許 HTTP 重新導向 URL。"
+          HttpLocalhostOnlyForNative: "http://localhost 重新導向 URL 僅允許用於本機應用程式。"
+      Native:
+        AuthMethodType:
+          NotNone: "原生應用的身分驗證方式應該為 None。"
+        RedirectUris:
+          MustBeHttpLocalhost: "重新導向 URL 必須以您自己的協議、http://127.0.0.1、http://[::1] 或 http://localhost 開頭。"
+      UserAgent:
+        AuthMethodType:
+          NotNone: "UserAgent 應用應使用 None 身分驗證方式。"
+      GrantType:
+        Refresh:
+          NoAuthCode: "Refresh Token 僅允許與授權碼（Authorization Code）模式一起使用。"
+Action:
+  Flow:
+    Type:
+      Unspecified: "未指定的"
+      ExternalAuthentication: "外部身分驗證"
+      CustomiseToken: "自訂權杖"
+      InternalAuthentication: "內部身分驗證"
+      CustomizeSAMLResponse: "補充 SAMLResponse"
+  TriggerType:
+    Unspecified: "未指定的"
+    PostAuthentication: "身分驗證後"
+    PreCreation: "建立前"
+    PostCreation: "建立後"
+    PreUserinfoCreation: "使用者資訊建立前"
+    PreAccessTokenCreation: "存取權杖建立前"
+    PreSAMLResponseCreation: "建立 SAMLResponse 前"

@@ -41,6 +41,10 @@ export const LANGS: Lang[] = [
     code: "zh",
   },
   {
+    name: "繁體中文",
+    code: "zh-Hant",
+  },
+  {
     name: "Русский",
     code: "ru",
   },
@@ -83,4 +87,18 @@ export function getLanguage(code: string): Lang {
     code,
     name: new Intl.DisplayNames([code], { type: "language" }).of(code) || code,
   };
+}
+
+/** Match a requested language tag to a supported locale while preserving Chinese script. */
+export function resolveLocale(tag: string): string | null {
+  const normalized = tag.trim().toLowerCase();
+  const exact = LANGS.find((lang) => lang.code.toLowerCase() === normalized);
+  if (exact) return exact.code;
+
+  const parts = normalized.split("-");
+  if (parts[0] === "zh") {
+    if (parts.includes("hans")) return "zh";
+    if (parts.includes("hant") || parts.some((part) => ["tw", "hk", "mo"].includes(part))) return "zh-Hant";
+  }
+  return LANGS.find((lang) => lang.code.toLowerCase() === parts[0])?.code ?? null;
 }

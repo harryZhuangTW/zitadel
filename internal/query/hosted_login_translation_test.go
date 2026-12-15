@@ -60,6 +60,28 @@ func TestGetSystemTranslation(t *testing.T) {
 			expectedEtag:     hex.EncodeToString(hashOK[:]),
 		},
 		{
+			testName:               "traditional Chinese is preferred over its Chinese parent",
+			systemTranslationToSet: okTranslation,
+			inputLanguage:          language.MustParse("zh-Hant"),
+			inputInstanceLanguage:  language.English,
+			expectedLanguage:       parsedOKTranslation["zh-Hant"],
+			expectedEtag: func() string {
+				hash := md5.Sum(fmt.Append(nil, parsedOKTranslation["zh-Hant"]))
+				return hex.EncodeToString(hash[:])
+			}(),
+		},
+		{
+			testName:               "traditional Chinese regional tag falls back to traditional script",
+			systemTranslationToSet: okTranslation,
+			inputLanguage:          language.MustParse("zh-Hant-TW"),
+			inputInstanceLanguage:  language.English,
+			expectedLanguage:       parsedOKTranslation["zh-Hant"],
+			expectedEtag: func() string {
+				hash := md5.Sum(fmt.Append(nil, parsedOKTranslation["zh-Hant"]))
+				return hex.EncodeToString(hash[:])
+			}(),
+		},
+		{
 			testName:               "when input language has translation should return it",
 			systemTranslationToSet: okTranslation,
 			inputLanguage:          language.MustParse("de"),
@@ -144,6 +166,10 @@ func TestGetHostedLoginTranslation(t *testing.T) {
 	parsedOKTranslation := map[string]map[string]any{}
 	require.NoError(t, json.Unmarshal(okTranslation, &parsedOKTranslation))
 
+	traditionalTranslation, err := structpb.NewStruct(parsedOKTranslation["zh-Hant"])
+	require.NoError(t, err)
+	traditionalHash := md5.Sum(fmt.Append(nil, parsedOKTranslation["zh-Hant"]))
+
 	protoDefaultTranslation, err := structpb.NewStruct(parsedOKTranslation["en"])
 	require.Nil(t, err)
 
@@ -208,6 +234,24 @@ func TestGetHostedLoginTranslation(t *testing.T) {
 			expectedResult: &settings.GetHostedLoginTranslationResponse{
 				Translations: protoDefaultTranslation,
 				Etag:         hex.EncodeToString(hashDefaultTranslations[:]),
+			},
+		},
+		{
+			testName:                "traditional Chinese does not inherit simplified Chinese customizations",
+			defaultInstanceLanguage: language.English,
+			sqlExpectations: []mock.Expectation{
+				mock.ExpectQuery(query,
+					mock.WithQueryArgs("123", "org", "instance-id", "zh-Hant", "zh-Hant"),
+					mock.WithQueryResult([]string{"file", "aggregate_type", "etag"}, [][]driver.Value{}),
+				),
+			},
+			inputRequest: &settings.GetHostedLoginTranslationRequest{
+				Locale: "zh-Hant",
+				Level:  &settings.GetHostedLoginTranslationRequest_OrganizationId{OrganizationId: "123"},
+			},
+			expectedResult: &settings.GetHostedLoginTranslationResponse{
+				Translations: traditionalTranslation,
+				Etag:         hex.EncodeToString(traditionalHash[:]),
 			},
 		},
 		{

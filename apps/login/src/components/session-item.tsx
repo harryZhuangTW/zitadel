@@ -34,7 +34,7 @@ export function isSessionPrimaryFactorAndLifetimeValid(session: Partial<Session>
 
 export function SessionItem({ session, reload, requestId }: { session: Session; reload: () => void; requestId?: string }) {
   const currentLocale = useLocale();
-  moment.locale(currentLocale === "zh" ? "zh-cn" : currentLocale);
+  moment.locale(currentLocale === "zh" ? "zh-cn" : currentLocale === "zh-Hant" ? "zh-tw" : currentLocale);
   const t = useTranslations("error");
 
   const [_loading, setLoading] = useState<boolean>(false);

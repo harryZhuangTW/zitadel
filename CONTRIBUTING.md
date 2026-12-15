@@ -623,16 +623,16 @@ Zitadel loads translations from four files:
 - [Email notification](./internal/notification/static/i18n)
 - [Common texts](./internal/static/i18n) for success or error toasts
 
-You may edit the texts in these files or create a new file for additional language support. Make sure you set the locale (ISO 639-1 code) as the name of the new language file.
-Please make sure that the languages within the files remain in their own language, e.g. German must always be `Deutsch.
+You may edit the texts in these files or create a new file for additional language support. Use a BCP 47 language tag as the file name, for example `en` or `zh-Hant`.
+Please make sure that the languages within the files remain in their own language, e.g. German must always be `Deutsch`.
 If you have added support for a new language, please also ensure that it is added in the list of languages in all the other language files.
 
 You also have to add some changes to the following files:
 
-- [Register Local File](./console/src/app/app.module.ts) - Import and register the Angular locale, register `i18n-iso-countries` locale
-- [Exclude from Angular prebundle](./console/angular.json) - Add `i18n-iso-countries/langs/<locale>.json` to `prebundle.exclude`
+- [Register Locale](./console/src/app/app.module.ts) - Import and register the Angular locale. Where available, also register the `i18n-iso-countries` locale.
+- [Exclude from Angular prebundle](./console/angular.json) - If using an `i18n-iso-countries` locale, add `i18n-iso-countries/langs/<locale>.json` to `prebundle.exclude`.
 - [Add Supported Language](./console/src/app/utils/language.ts)
-- [Customized Text Docs](./apps/docs/docs/guides/manage/customize/texts.md)
+- [Customized Text Docs](./apps/docs/content/guides/manage/customize/texts.mdx)
 - [Add language option](./internal/api/ui/login/static/templates/external_not_found_option.html)
 
 ### Login v2 (Next.js)
@@ -644,6 +644,8 @@ The new Login UI (Next.js) has its own translation files that are maintained sep
 - [System default translations](./internal/query/v2-default.json) - Add translations to the backend default translations file (required for Login v2 to work correctly)
 
 **Important**: The `v2-default.json` file contains system default translations served by the API. If a language is not present in this file, the API will fall back to the instance's default language (typically English), which will override the locale-specific translations. This is why adding translations to both `apps/login/locales/<locale>.json` AND `internal/query/v2-default.json` is required for Login v2.
+
+Traditional Chinese uses `zh-Hant`; `zh` remains Simplified Chinese. The Login v2 tests check that the `zh-Hant` entries in the locale file and `v2-default.json` stay in sync. The console lint target checks Traditional Chinese message keys and interpolation variables against English. The backend i18n tests check the bundled login, notification, and common translations.
 
 ## **Did you find a security flaw?**
 

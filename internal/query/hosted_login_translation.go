@@ -99,11 +99,12 @@ func (q *Queries) GetHostedLoginTranslation(ctx context.Context, req *settings.G
 		return nil, zerrors.ThrowInvalidArgument(nil, "QUERY-rZLAGi", "Errors.Arguments.Locale.Invalid")
 	}
 	parentLang := lang.Parent()
-	if parentLang.IsRoot() {
+	if parentLang.IsRoot() || lang == language.TraditionalChinese {
+		// Simplified Chinese customizations must not override Traditional Chinese.
 		parentLang = lang
 	}
 
-	sysTranslation, systemEtag, err := getSystemTranslation(parentLang, defaultInstLang)
+	sysTranslation, systemEtag, err := getSystemTranslation(lang, defaultInstLang)
 	if err != nil {
 		return nil, err
 	}
@@ -194,9 +195,15 @@ func (q *Queries) GetHostedLoginTranslation(ctx context.Context, req *settings.G
 
 func getSystemTranslation(lang, instanceDefaultLang language.Tag) (map[string]any, string, error) {
 	translation, ok := defaultSystemTranslations[lang]
+	if !ok && !lang.Parent().IsRoot() {
+		translation, ok = defaultSystemTranslations[lang.Parent()]
+	}
 	if !ok {
 		translation, ok = defaultSystemTranslations[instanceDefaultLang]
 		if !ok {
+			if parent := lang.Parent(); !parent.IsRoot() {
+				lang = parent
+			}
 			return nil, "", zerrors.ThrowNotFoundf(nil, "QUERY-6gb5QR", "Errors.Query.HostedLoginTranslationNotFound-%s", lang)
 		}
 	}
