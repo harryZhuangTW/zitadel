@@ -127,7 +127,7 @@ InitMFAOTPSMS:
 
 InitMFAU2F:
   Title: 新增安全金鑰
-  Description: 安全金鑰是一種驗證方法，可以內建在手機中、使用藍芽或直接插入電腦的 USB 埠。
+  Description: 安全金鑰是一種身分驗證方式，可內建於手機、透過藍牙連線，或直接插入電腦的 USB 連接埠。
   TokenNameLabel: 安全金鑰或裝置的名稱
   NotSupported: 您的瀏覽器不支援 WebAuthn。請確認瀏覽器已更新至最新版本，或改用其他瀏覽器（例如 Chrome、Safari、Firefox）。
   RegisterTokenButtonText: 新增安全金鑰
@@ -485,7 +485,7 @@ Errors:
     UsernameOrPassword:
       Invalid: 使用者名稱或密碼無效
     PasswordComplexityPolicy:
-      NotFound: 未找到密碼策略
+      NotFound: 找不到密碼政策
       MinLength: 密碼太短
       HasLower: 密碼必須包含小寫字母
       HasUpper: 密碼必須包含大寫字母

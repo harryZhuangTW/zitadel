@@ -63,7 +63,7 @@ Errors:
     CouldNotDialTLS: "無法使用 TLS 與 SMTP 伺服器聯絡，請檢查埠、防火牆問題..."
     CouldNotCreateClient: "無法建立 smtp 用戶端"
     CouldNotStartTLS: "無法啟動 tls"
-    CouldNotAuth: "無法新增 smtp 身分驗證，請檢查您的使用者名稱和密碼是否正確，如果正確，可能您的服務提供者需要 Zitadel 不支援的身分驗證方法"
+    CouldNotAuth: "無法設定 SMTP 身分驗證。請確認使用者名稱與密碼是否正確。若兩者皆正確，服務提供者可能要求使用 Zitadel 不支援的身分驗證方式。"
     CouldNotSetSender: "無法設定寄件者"
     CouldNotSetRecipient: "無法設定收件人"
   SMTPConfig:
@@ -328,9 +328,9 @@ Errors:
       SAMLMetadataMissing: "缺少 SAML 後設資料"
       SAMLMetadataFormat: "SAML 後設資料格式化錯誤"
       SAMLEntityIDAlreadyExisting: "SAML EntityID 已經存在"
-      OIDCAuthMethodNoSecret: "選擇的 OIDC 身分驗證方法不需要密鑰"
-      APIAuthMethodNoSecret: "選擇的 API 身分驗證方法不需要密鑰"
-      AuthMethodNoPrivateKeyJWT: "選擇的身分驗證方法不需要 Key"
+      OIDCAuthMethodNoSecret: "所選的 OIDC 身分驗證方式不需要 Client Secret"
+      APIAuthMethodNoSecret: "所選的 API 身分驗證方式不需要 Client Secret"
+      AuthMethodNoPrivateKeyJWT: "所選的身分驗證方式不需要金鑰"
       ClientSecretInvalid: "Client Secret 無效"
       Key:
         AlreadyExisting: "應用程式金鑰已存在"
@@ -678,11 +678,11 @@ EventTypes:
     impersonated: "已模擬使用者身分"
     username:
       reserved: "保留使用者名稱"
-      released: "使用者名稱已釋出"
+      released: "使用者名稱已釋放"
       changed: "使用者名稱已更改"
     email:
       reserved: "電子郵件地址已保留"
-      released: "電子郵件地址已釋出"
+      released: "電子郵件地址已釋放"
       changed: "電子郵件地址已更改"
       verified: "電子郵件地址已驗證"
       verification:
@@ -725,7 +725,7 @@ EventTypes:
           failed: "邀請檢查失敗"
       username:
         reserved: "保留使用者名稱"
-        released: "使用者名稱已釋出"
+        released: "使用者名稱已釋放"
       email:
         changed: "電子郵件地址已更改"
         verified: "電子郵件地址已驗證"
@@ -856,9 +856,8 @@ EventTypes:
       verification:
         failed: "手機號碼驗證失敗"
       code:
-        added: "生成的手機號碼驗證碼"
-        sent: "傳送手機號碼驗證碼"
-        removed: "電話號碼已刪除"
+        added: "已產生手機號碼驗證碼"
+        sent: "已傳送手機號碼驗證碼"
     profile:
       changed: "修改使用者資料"
     address:
@@ -1296,11 +1295,11 @@ EventTypes:
             added: "圖示已新增到深色模式品牌客製化政策"
             removed: "圖示已從深色模式品牌客製化政策中刪除"
         logo:
-          added: "徽標已新增到品牌客製化政策中"
-          removed: "徽標已從品牌客製化政策中刪除"
+          added: "標誌已新增到品牌客製化政策中"
+          removed: "標誌已從品牌客製化政策中刪除"
           dark:
-            added: "徽標已新增到深色模式品牌客製化政策中"
-            removed: "徽標從深色模式品牌客製化政策中刪除"
+            added: "標誌已新增到深色模式品牌客製化政策中"
+            removed: "標誌從深色模式品牌客製化政策中刪除"
       lockout:
         added: "新增了鎖定政策"
         changed: "鎖定政策已更改"

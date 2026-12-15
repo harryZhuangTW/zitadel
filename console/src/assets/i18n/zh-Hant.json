@@ -225,7 +225,7 @@
           "VP": "當使用者更改其電話號碼時，他們將收到一條帶有驗證新號碼的驗證碼的簡訊。",
           "VEO": "當使用者透過電子郵件方式新增 OTP 時，他們需要透過輸入傳送到其電子郵件地址的驗證碼來啟用它。",
           "VSO": "當使用者透過簡訊方式新增 OTP 時，他們需要透過輸入傳送到其電話號碼的驗證碼來啟用它。",
-          "IU": "當建立使用者邀請驗證碼時，他們將收到一封包含設定其身分驗證方法的連結的電子郵件。"
+          "IU": "建立邀請碼後，使用者會收到一封電子郵件，可透過信中的連結設定身分驗證方式。"
         }
       },
       "LOGIN_TEXTS": {
@@ -843,7 +843,7 @@
       "NAME": "名稱",
       "EMPTY": "沒有可用的裝置",
       "TITLE": "Passkey 身分驗證",
-      "DESCRIPTION": "新增基於 WebAuthn 的身分驗證方法以使用 Passkey 登入 Zitadel。",
+      "DESCRIPTION": "新增支援 WebAuthn 的身分驗證方式，即可使用 Passkey 登入 Zitadel。",
       "MANAGE_DESCRIPTION": "管理使用者的第二驗證方式。",
       "U2F": "新增方法",
       "U2F_DIALOG_TITLE": "身分驗證器",
@@ -1632,7 +1632,7 @@
     },
     "SECURITY": {
       "IFRAMETITLE": "iFrame",
-      "IFRAMEDESCRIPTION": "此設定會調整 CSP，允許指定網域以 iframe 嵌入頁面。啟用 iframe 可能增加點擊劫持的風險。",
+      "IFRAMEDESCRIPTION": "此設定會調整 CSP，允許指定網域以 iframe 嵌入頁面。啟用 iframe 可能增加點選劫持的風險。",
       "IFRAMEENABLED": "允許 iFrame",
       "ALLOWEDORIGINS": "允許的來源 URL",
       "IMPERSONATIONTITLE": "冒充",
@@ -1707,11 +1707,11 @@
       "COLORS": "顏色",
       "FONT": "字型",
       "ADVANCEDBEHAVIOR": "高階行為",
-      "DROP": "將影象拖放到此處或",
+      "DROP": "將圖片拖放到此處或",
       "RELEASE": "放開以上傳",
       "DROPFONT": "將字型檔案放入這裡",
       "RELEASEFONT": "放開以上傳",
-      "USEOFLOGO": "您的徽標將用於登入和電子郵件，而圖示用於較小的 UI 元素，例如管理控制台中的組織切換器",
+      "USEOFLOGO": "您的標誌將用於登入和電子郵件，而圖示用於較小的 UI 元素，例如管理控制台中的組織切換器",
       "MAXSIZE": "圖片最大支援 524kB",
       "EMAILNOSVG": "電子郵件不支援 SVG 檔案格式。因此建議以 PNG 或其他支援的格式上傳您的 Logo。",
       "MAXSIZEEXCEEDED": "檔案大小超過了 524kB。",
@@ -1776,7 +1776,7 @@
     },
     "LOGIN_TEXTS": {
       "TITLE": "登入介面文字",
-      "DESCRIPTION": "定義登入介面的文字。如果文字為空，將使用顯示為佔位符的預設值。",
+      "DESCRIPTION": "設定登入介面的文字。欄位留空時，會使用提示文字顯示的預設值。",
       "DESCRIPTION_SHORT": "定義登入介面的文字。",
       "NEWERVERSIONEXISTS": "存在較新版本",
       "CURRENTDATE": "目前的設定",
@@ -2288,11 +2288,6 @@
       "1": "實例",
       "2": "組織"
     },
-    "TYPES": {
-      "0": "未知",
-      "1": "OIDC",
-      "3": "JWT"
-    },
     "STATES": {
       "1": "啟用",
       "2": "停用"
@@ -2623,10 +2618,6 @@
       "CURRENT": "目前的設定",
       "TOKENSECTIONTITLE": "AuthToken 選項",
       "REDIRECTSECTIONTITLE": "重新導向設定",
-      "PROSWITCH": "我是專業人士。略過此嚮導。",
-      "NAMEANDTYPESECTION": "名稱和類型",
-      "TITLEFIRST": "先錄入一個名字。",
-      "TYPETITLE": "您要建立什麼類型的應用程式？",
       "REDIRECTTITLE": "指定登入將重新導向到的 URL。",
       "POSTREDIRECTTITLE": "這是登出後的重新導向 URI。",
       "REDIRECTDESCRIPTIONWEB": "重新導向 URI 必須以 https:// 開頭。只有啟用開發模式時才能使用 http://。",
