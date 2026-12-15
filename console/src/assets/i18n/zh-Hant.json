@@ -401,7 +401,7 @@
         "action": "建立使用者"
       },
       "user.grant.added": {
-        "title": "授予使用者",
+        "title": "指派角色給使用者",
         "description": "允許使用者存取你的應用程式並設定他們的角色。",
         "action": "指派角色給使用者"
       }
@@ -1121,8 +1121,8 @@
       "ADDITIONAL-EXTERNAL": "登入名稱 (外部組織)"
     },
     "TARGET": {
-      "SELF": "如果您想授予其他組織的使用者",
-      "EXTERNAL": "授予您組織的使用者",
+      "SELF": "若要指派角色給其他組織的使用者，請",
+      "EXTERNAL": "若要指派角色給您組織的使用者，請",
       "CLICKHERE": "點選這裡"
     },
     "SIGNEDOUT": "您已登出。點選「登入」按鈕再次登入。",
@@ -2855,10 +2855,10 @@
     "CREATIONTYPE": "建立類型",
     "CREATIONTYPES": {
       "3": "實例",
-      "2": "Organization",
+      "2": "組織",
       "0": "擁有的專案",
       "1": "已授權的專案",
-      "4": "Project"
+      "4": "專案"
     },
     "EDITROLE": "編輯角色",
     "EDITFOR": "編輯使用者：{{value}} 的角色",
