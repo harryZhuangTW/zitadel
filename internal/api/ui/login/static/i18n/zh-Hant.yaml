@@ -421,7 +421,7 @@ DeviceAuth:
     Denied: 裝置授權被拒絕。 您現在可以返回裝置。
 
 Footer:
-  PoweredBy: Powered By
+  PoweredBy: 技術提供：
   Tos: 服務條款
   PrivacyPolicy: 隱私權政策
   Help: 幫助
